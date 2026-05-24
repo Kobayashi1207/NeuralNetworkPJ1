@@ -1,0 +1,1394 @@
+# mlp单独的结果,直接运行test_train.py，不设置任何参数。
+epoch 0:   0%|                                                                                                                | 0/1563 [00:00<?, ?it/s]epoch: 0, iteration: 0, step: 0, lr: 0.060000
+[Train] loss: 2.444863, score: 0.15625
+[Dev]   loss: 2.289687, score: 0.16130
+best accuracy updated to 0.16130, saved to ./best_models\mlp\best_model.pickle
+epoch 0:   6%|█████▋                                                                                                | 87/1563 [00:00<00:07, 204.07it/s]epoch: 0, iteration: 100, step: 100, lr: 0.060000
+[Train] loss: 0.629057, score: 0.81250
+[Dev]   loss: 0.569235, score: 0.84840
+best accuracy updated to 0.84840, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  12%|███████████▋                                                                                         | 180/1563 [00:01<00:08, 172.29it/s]epoch: 0, iteration: 200, step: 200, lr: 0.060000
+[Train] loss: 0.465565, score: 0.87500
+[Dev]   loss: 0.439821, score: 0.87470
+best accuracy updated to 0.87470, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  19%|██████████████████▉                                                                                  | 294/1563 [00:01<00:07, 174.50it/s]epoch: 0, iteration: 300, step: 300, lr: 0.060000
+[Train] loss: 0.279825, score: 0.90625
+[Dev]   loss: 0.391770, score: 0.89140
+best accuracy updated to 0.89140, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  25%|████████████████████████▋                                                                            | 383/1563 [00:02<00:05, 196.99it/s]epoch: 0, iteration: 400, step: 400, lr: 0.060000
+[Train] loss: 0.328052, score: 0.87500
+[Dev]   loss: 0.341684, score: 0.90390
+best accuracy updated to 0.90390, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  31%|███████████████████████████████                                                                      | 481/1563 [00:02<00:05, 215.17it/s]epoch: 0, iteration: 500, step: 500, lr: 0.060000
+[Train] loss: 0.364182, score: 0.87500
+[Dev]   loss: 0.316727, score: 0.91170
+best accuracy updated to 0.91170, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  38%|██████████████████████████████████████▌                                                              | 596/1563 [00:03<00:04, 218.66it/s]epoch: 0, iteration: 600, step: 600, lr: 0.060000
+[Train] loss: 0.158903, score: 0.96875
+[Dev]   loss: 0.303829, score: 0.91540
+best accuracy updated to 0.91540, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  45%|█████████████████████████████████████████████▏                                                       | 699/1563 [00:03<00:03, 219.64it/s]epoch: 0, iteration: 700, step: 700, lr: 0.060000
+[Train] loss: 0.242240, score: 0.93750
+[Dev]   loss: 0.307814, score: 0.91140
+epoch 0:  51%|███████████████████████████████████████████████████▎                                                 | 795/1563 [00:04<00:03, 209.10it/s]epoch: 0, iteration: 800, step: 800, lr: 0.030000
+[Train] loss: 0.229785, score: 0.93750
+[Dev]   loss: 0.275068, score: 0.92300
+best accuracy updated to 0.92300, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  57%|█████████████████████████████████████████████████████████▍                                           | 888/1563 [00:04<00:03, 205.78it/s]epoch: 0, iteration: 900, step: 900, lr: 0.030000
+[Train] loss: 0.482465, score: 0.93750
+[Dev]   loss: 0.271040, score: 0.92450
+best accuracy updated to 0.92450, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  63%|███████████████████████████████████████████████████████████████▍                                     | 982/1563 [00:05<00:02, 206.03it/s]epoch: 0, iteration: 1000, step: 1000, lr: 0.030000
+[Train] loss: 0.399127, score: 0.87500
+[Dev]   loss: 0.267499, score: 0.92480
+best accuracy updated to 0.92480, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  69%|████████████████████████████████████████████████████████████████████▊                               | 1076/1563 [00:05<00:02, 209.16it/s]epoch: 0, iteration: 1100, step: 1100, lr: 0.030000
+[Train] loss: 0.286131, score: 0.93750
+[Dev]   loss: 0.257776, score: 0.92750
+best accuracy updated to 0.92750, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  75%|███████████████████████████████████████████████████████████████████████████                         | 1173/1563 [00:06<00:01, 206.78it/s]epoch: 0, iteration: 1200, step: 1200, lr: 0.030000
+[Train] loss: 0.161144, score: 0.96875
+[Dev]   loss: 0.260189, score: 0.92600
+epoch 0:  83%|███████████████████████████████████████████████████████████████████████████████████                 | 1298/1563 [00:07<00:01, 217.74it/s]epoch: 0, iteration: 1300, step: 1300, lr: 0.030000
+[Train] loss: 0.187153, score: 0.93750
+[Dev]   loss: 0.249242, score: 0.92860
+best accuracy updated to 0.92860, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  89%|████████████████████████████████████████████████████████████████████████████████████████▉           | 1391/1563 [00:07<00:00, 210.65it/s]epoch: 0, iteration: 1400, step: 1400, lr: 0.030000
+[Train] loss: 0.168030, score: 0.96875
+[Dev]   loss: 0.244292, score: 0.92850
+epoch 0:  95%|██████████████████████████████████████████████████████████████████████████████████████████████▉     | 1484/1563 [00:08<00:00, 211.82it/s]epoch: 0, iteration: 1500, step: 1500, lr: 0.030000
+[Train] loss: 0.294452, score: 0.90625
+[Dev]   loss: 0.242921, score: 0.93120
+best accuracy updated to 0.93120, saved to ./best_models\mlp\best_model.pickle
+epoch 0: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 183.39it/s]
+epoch 1:   1%|█▎                                                                                                    | 20/1563 [00:00<00:07, 199.33it/s]epoch: 1, iteration: 37, step: 1600, lr: 0.030000
+[Train] loss: 0.210158, score: 0.93750
+[Dev]   loss: 0.235166, score: 0.93360
+best accuracy updated to 0.93360, saved to ./best_models\mlp\best_model.pickle
+epoch 1:   8%|███████▉                                                                                             | 123/1563 [00:00<00:07, 191.25it/s]epoch: 1, iteration: 137, step: 1700, lr: 0.030000
+[Train] loss: 0.142107, score: 0.96875
+[Dev]   loss: 0.233815, score: 0.93350
+epoch 1:  14%|██████████████                                                                                       | 218/1563 [00:01<00:06, 204.59it/s]epoch: 1, iteration: 237, step: 1800, lr: 0.030000
+[Train] loss: 0.211023, score: 0.90625
+[Dev]   loss: 0.235583, score: 0.93210
+epoch 1:  20%|████████████████████▍                                                                                | 316/1563 [00:01<00:05, 215.16it/s]epoch: 1, iteration: 337, step: 1900, lr: 0.030000
+[Train] loss: 0.112394, score: 0.96875
+[Dev]   loss: 0.228138, score: 0.93350
+epoch 1:  28%|████████████████████████████▏                                                                        | 436/1563 [00:02<00:05, 220.03it/s]epoch: 1, iteration: 437, step: 2000, lr: 0.030000
+[Train] loss: 0.298587, score: 0.90625
+[Dev]   loss: 0.224571, score: 0.93540
+best accuracy updated to 0.93540, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  34%|██████████████████████████████████▍                                                                  | 532/1563 [00:02<00:04, 212.93it/s]epoch: 1, iteration: 537, step: 2100, lr: 0.030000
+[Train] loss: 0.296213, score: 0.87500
+[Dev]   loss: 0.223822, score: 0.93530
+epoch 1:  41%|█████████████████████████████████████████                                                            | 635/1563 [00:03<00:04, 221.17it/s]epoch: 1, iteration: 637, step: 2200, lr: 0.030000
+[Train] loss: 0.095437, score: 0.96875
+[Dev]   loss: 0.220035, score: 0.93570
+best accuracy updated to 0.93570, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  47%|███████████████████████████████████████████████▍                                                     | 735/1563 [00:03<00:03, 217.31it/s]epoch: 1, iteration: 737, step: 2300, lr: 0.030000
+[Train] loss: 0.179548, score: 0.93750
+[Dev]   loss: 0.218330, score: 0.93590
+best accuracy updated to 0.93590, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  53%|█████████████████████████████████████████████████████▋                                               | 830/1563 [00:04<00:03, 214.40it/s]epoch: 1, iteration: 837, step: 2400, lr: 0.015000
+[Train] loss: 0.103893, score: 0.96875
+[Dev]   loss: 0.215202, score: 0.93880
+best accuracy updated to 0.93880, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  60%|████████████████████████████████████████████████████████████                                         | 930/1563 [00:04<00:02, 218.16it/s]epoch: 1, iteration: 937, step: 2500, lr: 0.015000
+[Train] loss: 0.273291, score: 0.90625
+[Dev]   loss: 0.211160, score: 0.94190
+best accuracy updated to 0.94190, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  66%|█████████████████████████████████████████████████████████████████▊                                  | 1028/1563 [00:05<00:02, 208.82it/s]epoch: 1, iteration: 1037, step: 2600, lr: 0.015000
+[Train] loss: 0.422112, score: 0.87500
+[Dev]   loss: 0.210915, score: 0.94070
+epoch 1:  72%|████████████████████████████████████████████████████████████████████████                            | 1126/1563 [00:05<00:02, 205.82it/s]epoch: 1, iteration: 1137, step: 2700, lr: 0.015000
+[Train] loss: 0.342364, score: 0.90625
+[Dev]   loss: 0.209765, score: 0.94100
+epoch 1:  78%|█████████████████████████████████████████████████████████████████████████████▉                      | 1219/1563 [00:06<00:01, 205.91it/s]epoch: 1, iteration: 1237, step: 2800, lr: 0.015000
+[Train] loss: 0.251160, score: 0.90625
+[Dev]   loss: 0.205854, score: 0.94210
+best accuracy updated to 0.94210, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  84%|████████████████████████████████████████████████████████████████████████████████████▏               | 1315/1563 [00:06<00:01, 208.94it/s]epoch: 1, iteration: 1337, step: 2900, lr: 0.015000
+[Train] loss: 0.119895, score: 0.96875
+[Dev]   loss: 0.205434, score: 0.94100
+epoch 1:  92%|███████████████████████████████████████████████████████████████████████████████████████████▋        | 1433/1563 [00:07<00:00, 217.55it/s]epoch: 1, iteration: 1437, step: 3000, lr: 0.015000
+[Train] loss: 0.285216, score: 0.90625
+[Dev]   loss: 0.206819, score: 0.94170
+epoch 1:  98%|██████████████████████████████████████████████████████████████████████████████████████████████████▎ | 1536/1563 [00:07<00:00, 220.23it/s]epoch: 1, iteration: 1537, step: 3100, lr: 0.015000
+[Train] loss: 0.071043, score: 1.00000
+[Dev]   loss: 0.206784, score: 0.94000
+epoch 1: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 191.72it/s]
+epoch 2:   4%|████▏                                                                                                 | 65/1563 [00:00<00:06, 221.14it/s]epoch: 2, iteration: 74, step: 3200, lr: 0.015000
+[Train] loss: 0.206228, score: 0.90625
+[Dev]   loss: 0.204620, score: 0.94180
+epoch 2:  11%|██████████▋                                                                                          | 166/1563 [00:00<00:06, 223.50it/s]epoch: 2, iteration: 174, step: 3300, lr: 0.015000
+[Train] loss: 0.081834, score: 1.00000
+[Dev]   loss: 0.201785, score: 0.94070
+epoch 2:  17%|█████████████████▎                                                                                   | 268/1563 [00:01<00:05, 216.96it/s]epoch: 2, iteration: 274, step: 3400, lr: 0.015000
+[Train] loss: 0.088505, score: 0.96875
+[Dev]   loss: 0.199247, score: 0.94260
+best accuracy updated to 0.94260, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  24%|███████████████████████▉                                                                             | 371/1563 [00:01<00:05, 217.47it/s]epoch: 2, iteration: 374, step: 3500, lr: 0.015000
+[Train] loss: 0.044550, score: 1.00000
+[Dev]   loss: 0.198086, score: 0.94420
+best accuracy updated to 0.94420, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  30%|██████████████████████████████▎                                                                      | 469/1563 [00:02<00:05, 212.66it/s]epoch: 2, iteration: 474, step: 3600, lr: 0.015000
+[Train] loss: 0.221580, score: 0.96875
+[Dev]   loss: 0.197129, score: 0.94400
+epoch 2:  36%|████████████████████████████████████▋                                                                | 568/1563 [00:02<00:04, 214.33it/s]epoch: 2, iteration: 574, step: 3700, lr: 0.015000
+[Train] loss: 0.152531, score: 0.96875
+[Dev]   loss: 0.196727, score: 0.94450
+best accuracy updated to 0.94450, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  43%|███████████████████████████████████████████▎                                                         | 670/1563 [00:03<00:04, 215.46it/s]epoch: 2, iteration: 674, step: 3800, lr: 0.015000
+[Train] loss: 0.065948, score: 1.00000
+[Dev]   loss: 0.194722, score: 0.94500
+best accuracy updated to 0.94500, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  49%|█████████████████████████████████████████████████▌                                                   | 767/1563 [00:03<00:03, 212.56it/s]epoch: 2, iteration: 774, step: 3900, lr: 0.015000
+[Train] loss: 0.169232, score: 0.96875
+[Dev]   loss: 0.194655, score: 0.94440
+epoch 2:  55%|████████████████████████████████████████████████████████                                             | 867/1563 [00:04<00:03, 210.36it/s]epoch: 2, iteration: 874, step: 4000, lr: 0.007500
+[Train] loss: 0.139171, score: 0.93750
+[Dev]   loss: 0.192069, score: 0.94570
+best accuracy updated to 0.94570, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  62%|██████████████████████████████████████████████████████████████▍                                      | 966/1563 [00:04<00:02, 209.80it/s]epoch: 2, iteration: 974, step: 4100, lr: 0.007500
+[Train] loss: 0.147419, score: 0.93750
+[Dev]   loss: 0.191613, score: 0.94610
+best accuracy updated to 0.94610, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  68%|████████████████████████████████████████████████████████████████████▎                               | 1067/1563 [00:05<00:02, 215.37it/s]epoch: 2, iteration: 1074, step: 4200, lr: 0.007500
+[Train] loss: 0.190041, score: 0.93750
+[Dev]   loss: 0.191873, score: 0.94610
+epoch 2:  75%|██████████████████████████████████████████████████████████████████████████▋                         | 1168/1563 [00:05<00:01, 220.30it/s]epoch: 2, iteration: 1174, step: 4300, lr: 0.007500
+[Train] loss: 0.130168, score: 0.96875
+[Dev]   loss: 0.191109, score: 0.94540
+epoch 2:  81%|█████████████████████████████████████████████████████████████████████████████████                   | 1267/1563 [00:06<00:01, 216.86it/s]epoch: 2, iteration: 1274, step: 4400, lr: 0.007500
+[Train] loss: 0.085207, score: 0.96875
+[Dev]   loss: 0.190731, score: 0.94530
+epoch 2:  87%|███████████████████████████████████████████████████████████████████████████████████████▍            | 1367/1563 [00:06<00:00, 214.08it/s]epoch: 2, iteration: 1374, step: 4500, lr: 0.007500
+[Train] loss: 0.171107, score: 0.93750
+[Dev]   loss: 0.190139, score: 0.94600
+epoch 2:  93%|█████████████████████████████████████████████████████████████████████████████████████████████▎      | 1459/1563 [00:07<00:00, 201.85it/s]epoch: 2, iteration: 1474, step: 4600, lr: 0.007500
+[Train] loss: 0.456949, score: 0.93750
+[Dev]   loss: 0.189423, score: 0.94620
+best accuracy updated to 0.94620, saved to ./best_models\mlp\best_model.pickle
+epoch 2: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 194.35it/s]
+epoch 3:   0%|                                                                                                                | 0/1563 [00:00<?, ?it/s]epoch: 3, iteration: 11, step: 4700, lr: 0.007500
+[Train] loss: 0.145107, score: 0.96875
+[Dev]   loss: 0.188904, score: 0.94560
+epoch 3:   7%|██████▊                                                                                              | 106/1563 [00:00<00:06, 213.87it/s]epoch: 3, iteration: 111, step: 4800, lr: 0.007500
+[Train] loss: 0.215714, score: 0.90625
+[Dev]   loss: 0.188333, score: 0.94640
+best accuracy updated to 0.94640, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  13%|████████████▊                                                                                        | 199/1563 [00:01<00:06, 205.59it/s]epoch: 3, iteration: 211, step: 4900, lr: 0.007500
+[Train] loss: 0.062505, score: 1.00000
+[Dev]   loss: 0.187743, score: 0.94510
+epoch 3:  19%|███████████████████▏                                                                                 | 296/1563 [00:01<00:05, 213.97it/s]epoch: 3, iteration: 311, step: 5000, lr: 0.007500
+[Train] loss: 0.058656, score: 1.00000
+[Dev]   loss: 0.188152, score: 0.94610
+epoch 3:  25%|█████████████████████████▌                                                                           | 395/1563 [00:02<00:05, 211.43it/s]epoch: 3, iteration: 411, step: 5100, lr: 0.007500
+[Train] loss: 0.187064, score: 0.96875
+[Dev]   loss: 0.187532, score: 0.94560
+epoch 3:  32%|████████████████████████████████▏                                                                    | 498/1563 [00:02<00:04, 216.57it/s]epoch: 3, iteration: 511, step: 5200, lr: 0.007500
+[Train] loss: 0.182946, score: 0.93750
+[Dev]   loss: 0.186927, score: 0.94620
+epoch 3:  38%|██████████████████████████████████████▊                                                              | 600/1563 [00:03<00:04, 215.60it/s]epoch: 3, iteration: 611, step: 5300, lr: 0.007500
+[Train] loss: 0.291960, score: 0.96875
+[Dev]   loss: 0.186887, score: 0.94580
+epoch 3:  44%|████████████████████████████████████████████▊                                                        | 693/1563 [00:03<00:04, 203.81it/s]epoch: 3, iteration: 711, step: 5400, lr: 0.007500
+[Train] loss: 0.227985, score: 0.93750
+[Dev]   loss: 0.185422, score: 0.94690
+best accuracy updated to 0.94690, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  51%|███████████████████████████████████████████████████▍                                                 | 796/1563 [00:04<00:04, 187.04it/s]epoch: 3, iteration: 811, step: 5500, lr: 0.007500
+[Train] loss: 0.389275, score: 0.87500
+[Dev]   loss: 0.185238, score: 0.94740
+best accuracy updated to 0.94740, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  58%|██████████████████████████████████████████████████████████▌                                          | 907/1563 [00:04<00:03, 200.49it/s]epoch: 3, iteration: 911, step: 5600, lr: 0.007500
+[Train] loss: 0.109229, score: 0.96875
+[Dev]   loss: 0.185106, score: 0.94730
+epoch 3:  64%|████████████████████████████████████████████████████████████████                                    | 1001/1563 [00:05<00:02, 209.59it/s]epoch: 3, iteration: 1011, step: 5700, lr: 0.007500
+[Train] loss: 0.268521, score: 0.96875
+[Dev]   loss: 0.185788, score: 0.94640
+epoch 3:  70%|██████████████████████████████████████████████████████████████████████▏                             | 1098/1563 [00:05<00:02, 208.69it/s]epoch: 3, iteration: 1111, step: 5800, lr: 0.007500
+[Train] loss: 0.037000, score: 1.00000
+[Dev]   loss: 0.185347, score: 0.94760
+best accuracy updated to 0.94760, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  77%|████████████████████████████████████████████████████████████████████████████▌                       | 1196/1563 [00:06<00:01, 207.15it/s]epoch: 3, iteration: 1211, step: 5900, lr: 0.007500
+[Train] loss: 0.151870, score: 0.96875
+[Dev]   loss: 0.183131, score: 0.94820
+best accuracy updated to 0.94820, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  83%|██████████████████████████████████████████████████████████████████████████████████▌                 | 1290/1563 [00:06<00:01, 205.34it/s]epoch: 3, iteration: 1311, step: 6000, lr: 0.007500
+[Train] loss: 0.093190, score: 0.96875
+[Dev]   loss: 0.183184, score: 0.94810
+epoch 3:  90%|██████████████████████████████████████████████████████████████████████████████████████████          | 1408/1563 [00:07<00:00, 217.57it/s]epoch: 3, iteration: 1411, step: 6100, lr: 0.007500
+[Train] loss: 0.056792, score: 1.00000
+[Dev]   loss: 0.182210, score: 0.94770
+epoch 3:  96%|███████████████████████████████████████████████████████████████████████████████████████████████▉    | 1500/1563 [00:08<00:00, 171.63it/s]epoch: 3, iteration: 1511, step: 6200, lr: 0.007500
+[Train] loss: 0.272107, score: 0.90625
+[Dev]   loss: 0.182594, score: 0.94790
+epoch 3: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 186.02it/s]
+epoch 4:   3%|███                                                                                                   | 46/1563 [00:00<00:06, 227.16it/s]epoch: 4, iteration: 48, step: 6300, lr: 0.007500
+[Train] loss: 0.175580, score: 0.96875
+[Dev]   loss: 0.182193, score: 0.94760
+epoch 4:   9%|█████████▎                                                                                           | 145/1563 [00:00<00:06, 205.84it/s]epoch: 4, iteration: 148, step: 6400, lr: 0.007500
+[Train] loss: 0.215317, score: 0.93750
+[Dev]   loss: 0.181092, score: 0.94880
+best accuracy updated to 0.94880, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  16%|███████████████▊                                                                                     | 244/1563 [00:01<00:06, 209.23it/s]epoch: 4, iteration: 248, step: 6500, lr: 0.007500
+[Train] loss: 0.186485, score: 0.93750
+[Dev]   loss: 0.180931, score: 0.94760
+epoch 4:  22%|██████████████████████                                                                               | 341/1563 [00:01<00:05, 212.63it/s]epoch: 4, iteration: 348, step: 6600, lr: 0.007500
+[Train] loss: 0.071494, score: 1.00000
+[Dev]   loss: 0.180112, score: 0.94790
+epoch 4:  28%|████████████████████████████▎                                                                        | 439/1563 [00:02<00:05, 217.77it/s]epoch: 4, iteration: 448, step: 6700, lr: 0.007500
+[Train] loss: 0.051496, score: 1.00000
+[Dev]   loss: 0.180030, score: 0.94870
+epoch 4:  34%|██████████████████████████████████▊                                                                  | 539/1563 [00:02<00:04, 216.18it/s]epoch: 4, iteration: 548, step: 6800, lr: 0.007500
+[Train] loss: 0.298643, score: 0.93750
+[Dev]   loss: 0.179285, score: 0.94900
+best accuracy updated to 0.94900, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  41%|█████████████████████████████████████████▍                                                           | 641/1563 [00:03<00:04, 220.36it/s]epoch: 4, iteration: 648, step: 6900, lr: 0.007500
+[Train] loss: 0.196080, score: 0.96875
+[Dev]   loss: 0.179198, score: 0.94910
+best accuracy updated to 0.94910, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  47%|███████████████████████████████████████████████▌                                                     | 737/1563 [00:03<00:03, 214.82it/s]epoch: 4, iteration: 748, step: 7000, lr: 0.007500
+[Train] loss: 0.108175, score: 1.00000
+[Dev]   loss: 0.179122, score: 0.94840
+epoch 4:  54%|██████████████████████████████████████████████████████▎                                              | 840/1563 [00:04<00:03, 218.94it/s]epoch: 4, iteration: 848, step: 7100, lr: 0.007500
+[Train] loss: 0.243899, score: 0.93750
+[Dev]   loss: 0.178734, score: 0.94940
+best accuracy updated to 0.94940, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  60%|████████████████████████████████████████████████████████████▋                                        | 940/1563 [00:04<00:02, 216.12it/s]epoch: 4, iteration: 948, step: 7200, lr: 0.007500
+[Train] loss: 0.253657, score: 0.93750
+[Dev]   loss: 0.178317, score: 0.94980
+best accuracy updated to 0.94980, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  67%|██████████████████████████████████████████████████████████████████▋                                 | 1043/1563 [00:05<00:02, 226.31it/s]epoch: 4, iteration: 1048, step: 7300, lr: 0.007500
+[Train] loss: 0.061749, score: 1.00000
+[Dev]   loss: 0.178594, score: 0.94940
+epoch 4:  73%|████████████████████████████████████████████████████████████████████████▊                           | 1139/1563 [00:05<00:01, 221.00it/s]epoch: 4, iteration: 1148, step: 7400, lr: 0.007500
+[Train] loss: 0.191966, score: 0.93750
+[Dev]   loss: 0.178679, score: 0.94870
+epoch 4:  79%|███████████████████████████████████████████████████████████████████████████████▏                    | 1238/1563 [00:06<00:01, 218.60it/s]epoch: 4, iteration: 1248, step: 7500, lr: 0.007500
+[Train] loss: 0.114144, score: 0.93750
+[Dev]   loss: 0.177318, score: 0.94870
+epoch 4:  85%|█████████████████████████████████████████████████████████████████████████████████████▎              | 1333/1563 [00:06<00:01, 214.99it/s]epoch: 4, iteration: 1348, step: 7600, lr: 0.007500
+[Train] loss: 0.048921, score: 1.00000
+[Dev]   loss: 0.177116, score: 0.94900
+epoch 4:  92%|███████████████████████████████████████████████████████████████████████████████████████████▋        | 1433/1563 [00:07<00:00, 216.57it/s]epoch: 4, iteration: 1448, step: 7700, lr: 0.007500
+[Train] loss: 0.070309, score: 1.00000
+[Dev]   loss: 0.175873, score: 0.94900
+epoch 4:  98%|██████████████████████████████████████████████████████████████████████████████████████████████████  | 1532/1563 [00:07<00:00, 221.29it/s]epoch: 4, iteration: 1548, step: 7800, lr: 0.007500
+[Train] loss: 0.046602, score: 1.00000
+[Dev]   loss: 0.176193, score: 0.95040
+best accuracy updated to 0.95040, saved to ./best_models\mlp\best_model.pickle
+epoch 4: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████| 1563/1563 [00:07<00:00, 197.92it/s]
+Best validation accuracy: 0.95040
+
+
+# CNN结果
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes>  & 'e:\zxl\Python312\python.exe' 'c:\Users\CT\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher' '50413' '--' 'C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes\test_model.py' 
+accuracy: 0.9535
+
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes>  & 'e:\zxl\Python312\python.exe' 'c:\Users\CT\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher' '50413' '--' 'C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes\test_model.py' 
+accuracy: 0.9535
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes> python test_train.py --model cnn --epochs 5 --lr 0.02 --batch_size 32  
+epoch 0:   0%|                                                                                  | 0/1563 [00:00<?, ?it/s]epoch: 0, iteration: 0, step: 0, lr: 0.020000
+[Train] loss: 2.454443, score: 0.03125
+[Dev]   loss: 2.440542, score: 0.10410
+best accuracy updated to 0.10410, saved to ./best_models\cnn\best_model.pickle
+epoch 0:   6%|████▌                                                                   | 100/1563 [00:16<02:31,  9.63it/s]epoch: 0, iteration: 100, step: 100, lr: 0.020000
+[Train] loss: 0.369690, score: 0.93750
+[Dev]   loss: 0.578884, score: 0.81560
+best accuracy updated to 0.81560, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  13%|█████████▏                                                              | 200/1563 [00:32<02:19,  9.77it/s]epoch: 0, iteration: 200, step: 200, lr: 0.020000
+[Train] loss: 0.355831, score: 0.90625
+[Dev]   loss: 0.390126, score: 0.88800
+best accuracy updated to 0.88800, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  19%|█████████████▊                                                          | 300/1563 [00:47<02:10,  9.69it/s]epoch: 0, iteration: 300, step: 300, lr: 0.020000
+[Train] loss: 0.311288, score: 0.93750
+[Dev]   loss: 0.282757, score: 0.91580
+best accuracy updated to 0.91580, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  26%|██████████████████▍                                                     | 400/1563 [01:03<01:58,  9.85it/s]epoch: 0, iteration: 400, step: 400, lr: 0.020000
+[Train] loss: 0.307679, score: 0.87500
+[Dev]   loss: 0.257905, score: 0.92180
+best accuracy updated to 0.92180, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  32%|███████████████████████                                                 | 500/1563 [01:19<01:49,  9.74it/s]epoch: 0, iteration: 500, step: 500, lr: 0.020000
+[Train] loss: 0.204452, score: 0.90625
+[Dev]   loss: 0.208716, score: 0.93640
+best accuracy updated to 0.93640, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  38%|███████████████████████████▋                                            | 600/1563 [01:35<01:39,  9.69it/s]epoch: 0, iteration: 600, step: 600, lr: 0.020000
+[Train] loss: 0.138390, score: 0.93750
+[Dev]   loss: 0.210687, score: 0.93520
+epoch 0:  45%|████████████████████████████████▏                                       | 700/1563 [01:50<01:27,  9.89it/s]epoch: 0, iteration: 700, step: 700, lr: 0.020000
+[Train] loss: 0.055719, score: 1.00000
+[Dev]   loss: 0.192747, score: 0.94060
+best accuracy updated to 0.94060, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  51%|████████████████████████████████████▊                                   | 800/1563 [02:06<01:17,  9.89it/s]epoch: 0, iteration: 800, step: 800, lr: 0.010000
+[Train] loss: 0.066439, score: 1.00000
+[Dev]   loss: 0.173376, score: 0.94610
+best accuracy updated to 0.94610, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  58%|█████████████████████████████████████████▍                              | 900/1563 [02:21<01:06,  9.94it/s]epoch: 0, iteration: 900, step: 900, lr: 0.010000
+[Train] loss: 0.180426, score: 0.93750
+[Dev]   loss: 0.168841, score: 0.94790
+best accuracy updated to 0.94790, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  64%|█████████████████████████████████████████████▍                         | 1000/1563 [02:37<00:56,  9.89it/s]epoch: 0, iteration: 1000, step: 1000, lr: 0.010000
+[Train] loss: 0.142239, score: 0.96875
+[Dev]   loss: 0.158024, score: 0.95040
+best accuracy updated to 0.95040, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  70%|█████████████████████████████████████████████████▉                     | 1100/1563 [02:53<00:47,  9.69it/s]epoch: 0, iteration: 1100, step: 1100, lr: 0.010000
+[Train] loss: 0.083465, score: 0.96875
+[Dev]   loss: 0.138337, score: 0.95710
+best accuracy updated to 0.95710, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  77%|██████████████████████████████████████████████████████▌                | 1200/1563 [03:09<00:37,  9.68it/s]epoch: 0, iteration: 1200, step: 1200, lr: 0.010000
+[Train] loss: 0.078626, score: 0.96875
+[Dev]   loss: 0.138701, score: 0.95770
+best accuracy updated to 0.95770, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  83%|███████████████████████████████████████████████████████████            | 1300/1563 [03:25<00:27,  9.65it/s]epoch: 0, iteration: 1300, step: 1300, lr: 0.010000
+[Train] loss: 0.279693, score: 0.93750
+[Dev]   loss: 0.138507, score: 0.95700
+epoch 0:  90%|███████████████████████████████████████████████████████████████▌       | 1400/1563 [03:41<00:16,  9.74it/s]epoch: 0, iteration: 1400, step: 1400, lr: 0.010000
+[Train] loss: 0.032490, score: 1.00000
+[Dev]   loss: 0.134545, score: 0.95780
+best accuracy updated to 0.95780, saved to ./best_models\cnn\best_model.pickle
+epoch 0:  96%|████████████████████████████████████████████████████████████████████▏  | 1500/1563 [03:57<00:06,  9.67it/s]epoch: 0, iteration: 1500, step: 1500, lr: 0.010000
+[Train] loss: 0.343747, score: 0.90625
+[Dev]   loss: 0.125153, score: 0.96270
+best accuracy updated to 0.96270, saved to ./best_models\cnn\best_model.pickle
+epoch 0: 100%|███████████████████████████████████████████████████████████████████████| 1563/1563 [04:09<00:00,  6.27it/s] 
+epoch 1:   2%|█▋                                                                       | 37/1563 [00:03<02:36,  9.76it/s]epoch: 1, iteration: 37, step: 1600, lr: 0.010000
+[Train] loss: 0.084128, score: 0.93750
+[Dev]   loss: 0.122707, score: 0.96280
+best accuracy updated to 0.96280, saved to ./best_models\cnn\best_model.pickle
+epoch 1:   9%|██████▎                                                                 | 137/1563 [00:19<02:28,  9.61it/s]epoch: 1, iteration: 137, step: 1700, lr: 0.010000
+[Train] loss: 0.092393, score: 0.96875
+[Dev]   loss: 0.123535, score: 0.96100
+epoch 1:  15%|██████████▉                                                             | 237/1563 [00:35<02:15,  9.78it/s]epoch: 1, iteration: 237, step: 1800, lr: 0.010000
+[Train] loss: 0.040322, score: 1.00000
+[Dev]   loss: 0.119714, score: 0.96290
+best accuracy updated to 0.96290, saved to ./best_models\cnn\best_model.pickle
+epoch 1:  21%|███████████████▍                                                        | 336/1563 [00:51<02:08,  9.56it/s]epoch: 1, iteration: 337, step: 1900, lr: 0.010000
+[Train] loss: 0.121292, score: 0.93750
+[Dev]   loss: 0.119792, score: 0.96180
+epoch 1:  28%|████████████████████▏                                                   | 437/1563 [01:07<01:56,  9.63it/s]epoch: 1, iteration: 437, step: 2000, lr: 0.010000
+[Train] loss: 0.032220, score: 1.00000
+[Dev]   loss: 0.108780, score: 0.96470
+best accuracy updated to 0.96470, saved to ./best_models\cnn\best_model.pickle
+epoch 1:  34%|████████████████████████▋                                               | 537/1563 [01:22<01:44,  9.85it/s]epoch: 1, iteration: 537, step: 2100, lr: 0.010000
+[Train] loss: 0.033485, score: 1.00000
+[Dev]   loss: 0.107985, score: 0.96650
+best accuracy updated to 0.96650, saved to ./best_models\cnn\best_model.pickle
+epoch 1:  41%|█████████████████████████████▎                                          | 637/1563 [01:38<01:34,  9.78it/s]epoch: 1, iteration: 637, step: 2200, lr: 0.010000
+[Train] loss: 0.287252, score: 0.93750
+[Dev]   loss: 0.117992, score: 0.96310
+epoch 1:  47%|█████████████████████████████████▉                                      | 737/1563 [01:54<01:25,  9.63it/s]epoch: 1, iteration: 737, step: 2300, lr: 0.010000
+[Train] loss: 0.176030, score: 0.93750
+[Dev]   loss: 0.108513, score: 0.96500
+epoch 1:  54%|██████████████████████████████████████▌                                 | 837/1563 [02:10<01:13,  9.86it/s]epoch: 1, iteration: 837, step: 2400, lr: 0.005000
+[Train] loss: 0.085119, score: 0.96875
+[Dev]   loss: 0.105287, score: 0.96730
+best accuracy updated to 0.96730, saved to ./best_models\cnn\best_model.pickle
+epoch 1:  60%|███████████████████████████████████████████▏                            | 937/1563 [02:25<01:04,  9.69it/s]epoch: 1, iteration: 937, step: 2500, lr: 0.005000
+[Train] loss: 0.029666, score: 1.00000
+[Dev]   loss: 0.105663, score: 0.96700
+epoch 1:  66%|███████████████████████████████████████████████                        | 1037/1563 [02:41<00:53,  9.80it/s]epoch: 1, iteration: 1037, step: 2600, lr: 0.005000
+[Train] loss: 0.081851, score: 1.00000
+[Dev]   loss: 0.101980, score: 0.96910
+best accuracy updated to 0.96910, saved to ./best_models\cnn\best_model.pickle
+epoch 1:  73%|███████████████████████████████████████████████████▋                   | 1137/1563 [02:57<00:43,  9.83it/s]epoch: 1, iteration: 1137, step: 2700, lr: 0.005000
+[Train] loss: 0.053732, score: 1.00000
+[Dev]   loss: 0.103413, score: 0.96850
+epoch 1:  79%|████████████████████████████████████████████████████████▏              | 1237/1563 [03:12<00:33,  9.82it/s]epoch: 1, iteration: 1237, step: 2800, lr: 0.005000
+[Train] loss: 0.146703, score: 0.93750
+[Dev]   loss: 0.106517, score: 0.96680
+epoch 1:  86%|████████████████████████████████████████████████████████████▋          | 1337/1563 [03:28<00:23,  9.80it/s]epoch: 1, iteration: 1337, step: 2900, lr: 0.005000
+[Train] loss: 0.099814, score: 0.96875
+[Dev]   loss: 0.102965, score: 0.96830
+epoch 1:  92%|█████████████████████████████████████████████████████████████████▎     | 1437/1563 [03:44<00:13,  9.31it/s]epoch: 1, iteration: 1437, step: 3000, lr: 0.005000
+[Train] loss: 0.046836, score: 0.96875
+[Dev]   loss: 0.097055, score: 0.96980
+best accuracy updated to 0.96980, saved to ./best_models\cnn\best_model.pickle
+epoch 1:  98%|█████████████████████████████████████████████████████████████████████▊ | 1537/1563 [04:00<00:02,  9.87it/s]epoch: 1, iteration: 1537, step: 3100, lr: 0.005000
+[Train] loss: 0.105198, score: 0.96875
+[Dev]   loss: 0.097523, score: 0.96830
+epoch 1: 100%|███████████████████████████████████████████████████████████████████████| 1563/1563 [04:08<00:00,  6.30it/s] 
+epoch 2:   5%|███▍                                                                     | 74/1563 [00:07<02:31,  9.81it/s]epoch: 2, iteration: 74, step: 3200, lr: 0.005000
+[Train] loss: 0.065962, score: 0.96875
+[Dev]   loss: 0.097483, score: 0.96890
+epoch 2:  11%|████████                                                                | 174/1563 [00:23<02:21,  9.83it/s]epoch: 2, iteration: 174, step: 3300, lr: 0.005000
+[Train] loss: 0.035525, score: 1.00000
+[Dev]   loss: 0.095390, score: 0.96970
+epoch 2:  18%|████████████▌                                                           | 274/1563 [00:39<02:20,  9.18it/s]epoch: 2, iteration: 274, step: 3400, lr: 0.005000
+[Train] loss: 0.128111, score: 0.96875
+[Dev]   loss: 0.094607, score: 0.97010
+best accuracy updated to 0.97010, saved to ./best_models\cnn\best_model.pickle
+epoch 2:  24%|█████████████████▏                                                      | 374/1563 [00:54<02:00,  9.87it/s]epoch: 2, iteration: 374, step: 3500, lr: 0.005000
+[Train] loss: 0.067549, score: 1.00000
+[Dev]   loss: 0.094696, score: 0.96920
+epoch 2:  30%|█████████████████████▊                                                  | 474/1563 [01:10<01:50,  9.89it/s]epoch: 2, iteration: 474, step: 3600, lr: 0.005000
+[Train] loss: 0.220304, score: 0.87500
+[Dev]   loss: 0.092712, score: 0.97040
+best accuracy updated to 0.97040, saved to ./best_models\cnn\best_model.pickle
+epoch 2:  37%|██████████████████████████▍                                             | 574/1563 [01:26<01:39,  9.92it/s]epoch: 2, iteration: 574, step: 3700, lr: 0.005000
+[Train] loss: 0.018585, score: 1.00000
+[Dev]   loss: 0.093001, score: 0.97190
+best accuracy updated to 0.97190, saved to ./best_models\cnn\best_model.pickle
+epoch 2:  43%|███████████████████████████████                                         | 674/1563 [01:41<01:31,  9.68it/s]epoch: 2, iteration: 674, step: 3800, lr: 0.005000
+[Train] loss: 0.160884, score: 0.96875
+[Dev]   loss: 0.092354, score: 0.97050
+epoch 2:  50%|███████████████████████████████████▋                                    | 774/1563 [01:57<01:20,  9.86it/s]epoch: 2, iteration: 774, step: 3900, lr: 0.005000
+[Train] loss: 0.023331, score: 1.00000
+[Dev]   loss: 0.094286, score: 0.97080
+epoch 2:  56%|████████████████████████████████████████▎                               | 874/1563 [02:13<01:10,  9.79it/s]epoch: 2, iteration: 874, step: 4000, lr: 0.002500
+[Train] loss: 0.143608, score: 0.93750
+[Dev]   loss: 0.090819, score: 0.97180
+epoch 2:  62%|████████████████████████████████████████████▊                           | 974/1563 [02:29<01:00,  9.76it/s]epoch: 2, iteration: 974, step: 4100, lr: 0.002500
+[Train] loss: 0.100087, score: 0.90625
+[Dev]   loss: 0.089262, score: 0.97150
+epoch 2:  69%|████████████████████████████████████████████████▊                      | 1074/1563 [02:44<00:49,  9.87it/s]epoch: 2, iteration: 1074, step: 4200, lr: 0.002500
+[Train] loss: 0.360752, score: 0.90625
+[Dev]   loss: 0.089724, score: 0.97190
+epoch 2:  75%|█████████████████████████████████████████████████████▎                 | 1173/1563 [03:00<00:39,  9.80it/s]epoch: 2, iteration: 1174, step: 4300, lr: 0.002500
+[Train] loss: 0.185055, score: 0.93750
+[Dev]   loss: 0.087896, score: 0.97160
+epoch 2:  82%|█████████████████████████████████████████████████████████▊             | 1274/1563 [03:16<00:29,  9.69it/s]epoch: 2, iteration: 1274, step: 4400, lr: 0.002500
+[Train] loss: 0.141893, score: 0.96875
+[Dev]   loss: 0.087778, score: 0.97190
+epoch 2:  88%|██████████████████████████████████████████████████████████████▍        | 1374/1563 [03:31<00:19,  9.78it/s]epoch: 2, iteration: 1374, step: 4500, lr: 0.002500
+[Train] loss: 0.037160, score: 1.00000
+[Dev]   loss: 0.088725, score: 0.97180
+epoch 2:  94%|██████████████████████████████████████████████████████████████████▉    | 1474/1563 [03:47<00:09,  9.80it/s]epoch: 2, iteration: 1474, step: 4600, lr: 0.002500
+[Train] loss: 0.019808, score: 1.00000
+[Dev]   loss: 0.087985, score: 0.97140
+epoch 2: 100%|███████████████████████████████████████████████████████████████████████| 1563/1563 [04:03<00:00,  6.43it/s] 
+epoch 3:   1%|▌                                                                        | 11/1563 [00:01<02:53,  8.94it/s]epoch: 3, iteration: 11, step: 4700, lr: 0.002500
+[Train] loss: 0.103566, score: 0.93750
+[Dev]   loss: 0.087206, score: 0.97130
+epoch 3:   7%|█████                                                                   | 111/1563 [00:17<02:29,  9.74it/s]epoch: 3, iteration: 111, step: 4800, lr: 0.002500
+[Train] loss: 0.286961, score: 0.93750
+[Dev]   loss: 0.087012, score: 0.97180
+epoch 3:  13%|█████████▋                                                              | 211/1563 [00:33<02:17,  9.85it/s]epoch: 3, iteration: 211, step: 4900, lr: 0.002500
+[Train] loss: 0.008723, score: 1.00000
+[Dev]   loss: 0.087531, score: 0.97220
+best accuracy updated to 0.97220, saved to ./best_models\cnn\best_model.pickle
+epoch 3:  20%|██████████████▎                                                         | 311/1563 [00:49<02:08,  9.73it/s]epoch: 3, iteration: 311, step: 5000, lr: 0.002500
+[Train] loss: 0.043456, score: 1.00000
+[Dev]   loss: 0.090106, score: 0.97240
+best accuracy updated to 0.97240, saved to ./best_models\cnn\best_model.pickle
+epoch 3:  26%|██████████████████▉                                                     | 411/1563 [01:04<01:57,  9.82it/s]epoch: 3, iteration: 411, step: 5100, lr: 0.002500
+[Train] loss: 0.021619, score: 1.00000
+[Dev]   loss: 0.086201, score: 0.97180
+epoch 3:  33%|███████████████████████▌                                                | 511/1563 [01:20<01:47,  9.78it/s]epoch: 3, iteration: 511, step: 5200, lr: 0.002500
+[Train] loss: 0.038260, score: 1.00000
+[Dev]   loss: 0.086218, score: 0.97280
+best accuracy updated to 0.97280, saved to ./best_models\cnn\best_model.pickle
+epoch 3:  39%|████████████████████████████▏                                           | 611/1563 [01:36<01:37,  9.74it/s]epoch: 3, iteration: 611, step: 5300, lr: 0.002500
+[Train] loss: 0.025200, score: 1.00000
+[Dev]   loss: 0.085989, score: 0.97140
+epoch 3:  45%|████████████████████████████████▊                                       | 711/1563 [01:52<01:27,  9.70it/s]epoch: 3, iteration: 711, step: 5400, lr: 0.002500
+[Train] loss: 0.020595, score: 1.00000
+[Dev]   loss: 0.087202, score: 0.97300
+best accuracy updated to 0.97300, saved to ./best_models\cnn\best_model.pickle
+epoch 3:  52%|█████████████████████████████████████▎                                  | 811/1563 [02:07<01:16,  9.87it/s]epoch: 3, iteration: 811, step: 5500, lr: 0.002500
+[Train] loss: 0.018041, score: 1.00000
+[Dev]   loss: 0.084976, score: 0.97310
+best accuracy updated to 0.97310, saved to ./best_models\cnn\best_model.pickle
+epoch 3:  58%|█████████████████████████████████████████▉                              | 911/1563 [02:23<01:06,  9.82it/s]epoch: 3, iteration: 911, step: 5600, lr: 0.002500
+[Train] loss: 0.038794, score: 1.00000
+[Dev]   loss: 0.086205, score: 0.97270
+epoch 3:  65%|█████████████████████████████████████████████▉                         | 1011/1563 [02:39<00:55,  9.91it/s]epoch: 3, iteration: 1011, step: 5700, lr: 0.002500
+[Train] loss: 0.016546, score: 1.00000
+[Dev]   loss: 0.087423, score: 0.97240
+epoch 3:  71%|██████████████████████████████████████████████████▍                    | 1111/1563 [02:54<00:45,  9.85it/s]epoch: 3, iteration: 1111, step: 5800, lr: 0.002500
+[Train] loss: 0.251617, score: 0.90625
+[Dev]   loss: 0.087272, score: 0.97300
+epoch 3:  77%|███████████████████████████████████████████████████████                | 1211/1563 [03:10<00:35,  9.83it/s]epoch: 3, iteration: 1211, step: 5900, lr: 0.002500
+[Train] loss: 0.187828, score: 0.96875
+[Dev]   loss: 0.084365, score: 0.97290
+epoch 3:  84%|███████████████████████████████████████████████████████████▌           | 1311/1563 [03:26<00:25,  9.75it/s]epoch: 3, iteration: 1311, step: 6000, lr: 0.002500
+[Train] loss: 0.013668, score: 1.00000
+[Dev]   loss: 0.085008, score: 0.97340
+best accuracy updated to 0.97340, saved to ./best_models\cnn\best_model.pickle
+epoch 3:  90%|████████████████████████████████████████████████████████████████       | 1411/1563 [03:41<00:15,  9.68it/s]epoch: 3, iteration: 1411, step: 6100, lr: 0.002500
+[Train] loss: 0.128953, score: 0.96875
+[Dev]   loss: 0.083934, score: 0.97340
+epoch 3:  97%|████████████████████████████████████████████████████████████████████▋  | 1511/1563 [03:57<00:05,  9.79it/s]epoch: 3, iteration: 1511, step: 6200, lr: 0.002500
+[Train] loss: 0.070721, score: 0.96875
+[Dev]   loss: 0.084438, score: 0.97270
+epoch 3: 100%|███████████████████████████████████████████████████████████████████████| 1563/1563 [04:08<00:00,  6.29it/s] 
+epoch 4:   3%|██▏                                                                      | 48/1563 [00:05<02:33,  9.84it/s]epoch: 4, iteration: 48, step: 6300, lr: 0.002500
+[Train] loss: 0.067354, score: 0.96875
+[Dev]   loss: 0.083870, score: 0.97270
+epoch 4:   9%|██████▊                                                                 | 148/1563 [00:20<02:25,  9.71it/s]epoch: 4, iteration: 148, step: 6400, lr: 0.002500
+[Train] loss: 0.017397, score: 1.00000
+[Dev]   loss: 0.083646, score: 0.97410
+best accuracy updated to 0.97410, saved to ./best_models\cnn\best_model.pickle
+epoch 4:  16%|███████████▍                                                            | 248/1563 [00:36<02:13,  9.85it/s]epoch: 4, iteration: 248, step: 6500, lr: 0.002500
+[Train] loss: 0.061238, score: 0.96875
+[Dev]   loss: 0.084916, score: 0.97200
+epoch 4:  22%|████████████████                                                        | 348/1563 [00:52<02:03,  9.83it/s]epoch: 4, iteration: 348, step: 6600, lr: 0.002500
+[Train] loss: 0.010935, score: 1.00000
+[Dev]   loss: 0.083409, score: 0.97300
+epoch 4:  29%|████████████████████▋                                                   | 448/1563 [01:07<01:55,  9.65it/s]epoch: 4, iteration: 448, step: 6700, lr: 0.002500
+[Train] loss: 0.018413, score: 1.00000
+[Dev]   loss: 0.082573, score: 0.97410
+epoch 4:  35%|█████████████████████████▏                                              | 548/1563 [01:23<01:43,  9.79it/s]epoch: 4, iteration: 548, step: 6800, lr: 0.002500
+[Train] loss: 0.144105, score: 0.96875
+[Dev]   loss: 0.083275, score: 0.97300
+epoch 4:  41%|█████████████████████████████▊                                          | 648/1563 [01:39<01:33,  9.74it/s]epoch: 4, iteration: 648, step: 6900, lr: 0.002500
+[Train] loss: 0.020073, score: 1.00000
+[Dev]   loss: 0.083826, score: 0.97420
+best accuracy updated to 0.97420, saved to ./best_models\cnn\best_model.pickle
+epoch 4:  48%|██████████████████████████████████▍                                     | 748/1563 [01:54<01:23,  9.77it/s]epoch: 4, iteration: 748, step: 7000, lr: 0.002500
+[Train] loss: 0.062704, score: 0.96875
+[Dev]   loss: 0.083630, score: 0.97330
+epoch 4:  54%|███████████████████████████████████████                                 | 848/1563 [02:10<01:12,  9.80it/s]epoch: 4, iteration: 848, step: 7100, lr: 0.002500
+[Train] loss: 0.033628, score: 1.00000
+[Dev]   loss: 0.082601, score: 0.97360
+epoch 4:  61%|███████████████████████████████████████████▋                            | 948/1563 [02:26<01:03,  9.75it/s]epoch: 4, iteration: 948, step: 7200, lr: 0.002500
+[Train] loss: 0.029377, score: 1.00000
+[Dev]   loss: 0.084565, score: 0.97390
+epoch 4:  67%|███████████████████████████████████████████████▌                       | 1047/1563 [02:42<00:52,  9.82it/s]epoch: 4, iteration: 1048, step: 7300, lr: 0.002500
+[Train] loss: 0.008956, score: 1.00000
+[Dev]   loss: 0.084011, score: 0.97360
+epoch 4:  73%|████████████████████████████████████████████████████▏                  | 1148/1563 [02:57<00:42,  9.68it/s]epoch: 4, iteration: 1148, step: 7400, lr: 0.002500
+[Train] loss: 0.130278, score: 0.93750
+[Dev]   loss: 0.081653, score: 0.97400
+epoch 4:  80%|████████████████████████████████████████████████████████▋              | 1248/1563 [03:13<00:32,  9.76it/s]epoch: 4, iteration: 1248, step: 7500, lr: 0.002500
+[Train] loss: 0.023337, score: 1.00000
+[Dev]   loss: 0.080798, score: 0.97470
+best accuracy updated to 0.97470, saved to ./best_models\cnn\best_model.pickle
+epoch 4:  86%|█████████████████████████████████████████████████████████████▏         | 1348/1563 [03:29<00:22,  9.73it/s]epoch: 4, iteration: 1348, step: 7600, lr: 0.002500
+[Train] loss: 0.097756, score: 0.96875
+[Dev]   loss: 0.081339, score: 0.97520
+best accuracy updated to 0.97520, saved to ./best_models\cnn\best_model.pickle
+epoch 4:  93%|█████████████████████████████████████████████████████████████████▊     | 1448/1563 [03:45<00:11,  9.82it/s]epoch: 4, iteration: 1448, step: 7700, lr: 0.002500
+[Train] loss: 0.168423, score: 0.93750
+[Dev]   loss: 0.083239, score: 0.97330
+epoch 4:  99%|██████████████████████████████████████████████████████████████████████▎| 1548/1563 [04:01<00:01,  9.75it/s]epoch: 4, iteration: 1548, step: 7800, lr: 0.002500
+[Train] loss: 0.073130, score: 0.96875
+[Dev]   loss: 0.080254, score: 0.97440
+epoch 4: 100%|███████████████████████████████████████████████████████████████████████| 1563/1563 [04:08<00:00,  6.30it/s] 
+Best validation accuracy: 0.97520
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes> python codes/test_model.py --model cnn --model_path ./best_models/cnn/best_model.pickle
+E:\zxl\Python312\python.exe: can't open file 'C:\\Users\\CT\\Desktop\\张筱霖临时文件夹\\PJ1\\codes\\codes\\test_model.py': [Errno 2] No such file or directory
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes> python test_model.py --model cnn --model_path ./best_models/cnn/best_model.pickle      
+accuracy: 0.9788
+
+# 动量
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes> python test_train.py --model mlp --epochs 5 --optimizer momentum --momentum 0.9 --scheduler none      
+epoch 0:   0%|                                                                                  | 0/1563 [00:00<?, ?it/s]epoch: 0, iteration: 0, step: 0, lr: 0.060000
+[Train] loss: 2.444863, score: 0.15625
+[Dev]   loss: 2.289687, score: 0.16130
+best accuracy updated to 0.16130, saved to ./best_models\mlp\best_model.pickle
+epoch 0:   6%|████                                                                    | 89/1563 [00:00<00:12, 118.80it/s]epoch: 0, iteration: 100, step: 100, lr: 0.060000
+[Train] loss: 0.356785, score: 0.90625
+[Dev]   loss: 0.458103, score: 0.85810
+best accuracy updated to 0.85810, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  13%|█████████                                                              | 199/1563 [00:01<00:12, 112.53it/s]epoch: 0, iteration: 200, step: 200, lr: 0.060000
+[Train] loss: 0.304811, score: 0.93750
+[Dev]   loss: 0.329787, score: 0.90200
+best accuracy updated to 0.90200, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  19%|█████████████▋                                                         | 300/1563 [00:02<00:10, 120.81it/s]epoch: 0, iteration: 300, step: 300, lr: 0.060000
+[Train] loss: 0.119363, score: 0.96875
+[Dev]   loss: 0.235442, score: 0.92850
+best accuracy updated to 0.92850, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  25%|█████████████████▋                                                     | 389/1563 [00:03<00:09, 118.68it/s]epoch: 0, iteration: 400, step: 400, lr: 0.060000
+[Train] loss: 0.113163, score: 0.96875
+[Dev]   loss: 0.213370, score: 0.93490
+best accuracy updated to 0.93490, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  31%|██████████████████████▎                                                | 491/1563 [00:04<00:08, 121.27it/s]epoch: 0, iteration: 500, step: 500, lr: 0.060000
+[Train] loss: 0.222729, score: 0.90625
+[Dev]   loss: 0.179451, score: 0.94820
+best accuracy updated to 0.94820, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  38%|██████████████████████████▉                                            | 593/1563 [00:05<00:07, 122.07it/s]epoch: 0, iteration: 600, step: 600, lr: 0.060000
+[Train] loss: 0.114944, score: 0.93750
+[Dev]   loss: 0.183997, score: 0.94690
+epoch 0:  45%|███████████████████████████████▋                                       | 697/1563 [00:06<00:07, 122.68it/s]epoch: 0, iteration: 700, step: 700, lr: 0.060000
+[Train] loss: 0.260300, score: 0.93750
+[Dev]   loss: 0.175597, score: 0.94820
+epoch 0:  51%|████████████████████████████████████▎                                  | 800/1563 [00:07<00:06, 120.65it/s]epoch: 0, iteration: 800, step: 800, lr: 0.060000
+[Train] loss: 0.088785, score: 0.96875
+[Dev]   loss: 0.162689, score: 0.95200
+best accuracy updated to 0.95200, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  57%|████████████████████████████████████████▍                              | 890/1563 [00:08<00:05, 121.64it/s]epoch: 0, iteration: 900, step: 900, lr: 0.060000
+[Train] loss: 0.520170, score: 0.96875
+[Dev]   loss: 0.163262, score: 0.95170
+epoch 0:  63%|████████████████████████████████████████████▉                          | 990/1563 [00:09<00:04, 116.60it/s]epoch: 0, iteration: 1000, step: 1000, lr: 0.060000
+[Train] loss: 0.256765, score: 0.90625
+[Dev]   loss: 0.152644, score: 0.95400
+best accuracy updated to 0.95400, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  70%|████████████████████████████████████████████████▊                     | 1091/1563 [00:10<00:03, 120.33it/s]epoch: 0, iteration: 1100, step: 1100, lr: 0.060000
+[Train] loss: 0.084449, score: 0.96875
+[Dev]   loss: 0.140389, score: 0.95450
+best accuracy updated to 0.95450, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  76%|█████████████████████████████████████████████████████▍                | 1192/1563 [00:11<00:03, 122.32it/s]epoch: 0, iteration: 1200, step: 1200, lr: 0.060000
+[Train] loss: 0.069867, score: 0.96875
+[Dev]   loss: 0.147843, score: 0.95530
+best accuracy updated to 0.95530, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  83%|█████████████████████████████████████████████████████████▉            | 1295/1563 [00:11<00:02, 122.16it/s]epoch: 0, iteration: 1300, step: 1300, lr: 0.060000
+[Train] loss: 0.089173, score: 0.96875
+[Dev]   loss: 0.140177, score: 0.95480
+epoch 0:  90%|██████████████████████████████████████████████████████████████▋       | 1399/1563 [00:12<00:01, 121.21it/s]epoch: 0, iteration: 1400, step: 1400, lr: 0.060000
+[Train] loss: 0.055840, score: 0.96875
+[Dev]   loss: 0.125657, score: 0.96190
+best accuracy updated to 0.96190, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  95%|██████████████████████████████████████████████████████████████████▋   | 1489/1563 [00:13<00:00, 121.01it/s]epoch: 0, iteration: 1500, step: 1500, lr: 0.060000
+[Train] loss: 0.025331, score: 1.00000
+[Dev]   loss: 0.123194, score: 0.96070
+epoch 0: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:14<00:00, 108.15it/s] 
+epoch 1:   2%|█▋                                                                      | 36/1563 [00:00<00:13, 116.83it/s]epoch: 1, iteration: 37, step: 1600, lr: 0.060000
+[Train] loss: 0.082863, score: 0.96875
+[Dev]   loss: 0.118998, score: 0.96370
+best accuracy updated to 0.96370, saved to ./best_models\mlp\best_model.pickle
+epoch 1:   8%|█████▊                                                                 | 128/1563 [00:01<00:11, 123.40it/s]epoch: 1, iteration: 137, step: 1700, lr: 0.060000
+[Train] loss: 0.052415, score: 0.96875
+[Dev]   loss: 0.124433, score: 0.96230
+epoch 1:  15%|██████████▍                                                            | 230/1563 [00:02<00:11, 120.53it/s]epoch: 1, iteration: 237, step: 1800, lr: 0.060000
+[Train] loss: 0.058619, score: 0.96875
+[Dev]   loss: 0.128723, score: 0.96110
+epoch 1:  21%|███████████████▏                                                       | 333/1563 [00:03<00:10, 117.79it/s]epoch: 1, iteration: 337, step: 1900, lr: 0.060000
+[Train] loss: 0.022821, score: 1.00000
+[Dev]   loss: 0.123916, score: 0.96560
+best accuracy updated to 0.96560, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  28%|███████████████████▊                                                   | 436/1563 [00:03<00:09, 121.81it/s]epoch: 1, iteration: 437, step: 2000, lr: 0.060000
+[Train] loss: 0.144452, score: 0.96875
+[Dev]   loss: 0.111308, score: 0.96620
+best accuracy updated to 0.96620, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  34%|███████████████████████▊                                               | 525/1563 [00:04<00:08, 119.50it/s]epoch: 1, iteration: 537, step: 2100, lr: 0.060000
+[Train] loss: 0.171521, score: 0.93750
+[Dev]   loss: 0.113782, score: 0.96210
+epoch 1:  40%|████████████████████████████▌                                          | 628/1563 [00:05<00:07, 121.63it/s]epoch: 1, iteration: 637, step: 2200, lr: 0.060000
+[Train] loss: 0.048191, score: 0.96875
+[Dev]   loss: 0.116284, score: 0.96310
+epoch 1:  47%|█████████████████████████████████▏                                     | 730/1563 [00:06<00:06, 121.96it/s]epoch: 1, iteration: 737, step: 2300, lr: 0.060000
+[Train] loss: 0.167316, score: 0.93750
+[Dev]   loss: 0.117695, score: 0.96440
+epoch 1:  53%|█████████████████████████████████████▊                                 | 832/1563 [00:07<00:06, 121.50it/s]epoch: 1, iteration: 837, step: 2400, lr: 0.060000
+[Train] loss: 0.050527, score: 0.96875
+[Dev]   loss: 0.101800, score: 0.96880
+best accuracy updated to 0.96880, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  60%|██████████████████████████████████████████▌                            | 936/1563 [00:08<00:05, 121.08it/s]epoch: 1, iteration: 937, step: 2500, lr: 0.060000
+[Train] loss: 0.359373, score: 0.84375
+[Dev]   loss: 0.110389, score: 0.96530
+epoch 1:  66%|█████████████████████████████████████████████▉                        | 1027/1563 [00:09<00:04, 120.20it/s]epoch: 1, iteration: 1037, step: 2600, lr: 0.060000
+[Train] loss: 0.082856, score: 0.96875
+[Dev]   loss: 0.116993, score: 0.96390
+epoch 1:  72%|██████████████████████████████████████████████████▌                   | 1130/1563 [00:10<00:03, 121.70it/s]epoch: 1, iteration: 1137, step: 2700, lr: 0.060000
+[Train] loss: 0.202729, score: 0.90625
+[Dev]   loss: 0.105631, score: 0.96820
+epoch 1:  79%|███████████████████████████████████████████████████████▎              | 1234/1563 [00:11<00:02, 121.61it/s]epoch: 1, iteration: 1237, step: 2800, lr: 0.060000
+[Train] loss: 0.166193, score: 0.90625
+[Dev]   loss: 0.128239, score: 0.96220
+epoch 1:  85%|███████████████████████████████████████████████████████████▊          | 1335/1563 [00:12<00:01, 119.11it/s]epoch: 1, iteration: 1337, step: 2900, lr: 0.060000
+[Train] loss: 0.027155, score: 1.00000
+[Dev]   loss: 0.103982, score: 0.96790
+epoch 1:  91%|███████████████████████████████████████████████████████████████▊      | 1426/1563 [00:12<00:01, 120.51it/s]epoch: 1, iteration: 1437, step: 3000, lr: 0.060000
+[Train] loss: 0.130741, score: 0.96875
+[Dev]   loss: 0.110293, score: 0.96610
+epoch 1:  98%|████████████████████████████████████████████████████████████████████▍ | 1529/1563 [00:13<00:00, 122.80it/s]epoch: 1, iteration: 1537, step: 3100, lr: 0.060000
+[Train] loss: 0.015504, score: 1.00000
+[Dev]   loss: 0.129597, score: 0.96180
+epoch 1: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:14<00:00, 109.53it/s]
+epoch 2:   4%|██▊                                                                     | 62/1563 [00:00<00:12, 123.03it/s]epoch: 2, iteration: 74, step: 3200, lr: 0.060000
+[Train] loss: 0.036347, score: 0.96875
+[Dev]   loss: 0.092310, score: 0.97270
+best accuracy updated to 0.97270, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  10%|███████▎                                                               | 162/1563 [00:01<00:11, 116.97it/s]epoch: 2, iteration: 174, step: 3300, lr: 0.060000
+[Train] loss: 0.038357, score: 0.96875
+[Dev]   loss: 0.105367, score: 0.96730
+epoch 2:  17%|████████████                                                           | 266/1563 [00:02<00:10, 122.16it/s]epoch: 2, iteration: 274, step: 3400, lr: 0.060000
+[Train] loss: 0.013939, score: 1.00000
+[Dev]   loss: 0.097502, score: 0.97180
+epoch 2:  24%|████████████████▊                                                      | 370/1563 [00:03<00:09, 119.47it/s]epoch: 2, iteration: 374, step: 3500, lr: 0.060000
+[Train] loss: 0.022433, score: 1.00000
+[Dev]   loss: 0.103619, score: 0.96990
+epoch 2:  30%|█████████████████████▍                                                 | 473/1563 [00:04<00:08, 121.56it/s]epoch: 2, iteration: 474, step: 3600, lr: 0.060000
+[Train] loss: 0.130030, score: 0.93750
+[Dev]   loss: 0.099739, score: 0.97070
+epoch 2:  36%|█████████████████████████▌                                             | 564/1563 [00:05<00:08, 120.12it/s]epoch: 2, iteration: 574, step: 3700, lr: 0.060000
+[Train] loss: 0.007625, score: 1.00000
+[Dev]   loss: 0.104728, score: 0.96900
+epoch 2:  43%|██████████████████████████████▎                                        | 666/1563 [00:05<00:07, 120.65it/s]epoch: 2, iteration: 674, step: 3800, lr: 0.060000
+[Train] loss: 0.006331, score: 1.00000
+[Dev]   loss: 0.130434, score: 0.95900
+epoch 2:  49%|██████████████████████████████████▉                                    | 770/1563 [00:06<00:06, 122.41it/s]epoch: 2, iteration: 774, step: 3900, lr: 0.060000
+[Train] loss: 0.030977, score: 1.00000
+[Dev]   loss: 0.124286, score: 0.96440
+epoch 2:  56%|███████████████████████████████████████▋                               | 873/1563 [00:07<00:05, 121.89it/s]epoch: 2, iteration: 874, step: 4000, lr: 0.060000
+[Train] loss: 0.100750, score: 0.96875
+[Dev]   loss: 0.105312, score: 0.96880
+epoch 2:  62%|███████████████████████████████████████████▋                           | 962/1563 [00:08<00:04, 120.95it/s]epoch: 2, iteration: 974, step: 4100, lr: 0.060000
+[Train] loss: 0.096413, score: 0.96875
+[Dev]   loss: 0.107145, score: 0.96780
+epoch 2:  68%|███████████████████████████████████████████████▋                      | 1065/1563 [00:09<00:04, 122.54it/s]epoch: 2, iteration: 1074, step: 4200, lr: 0.060000
+[Train] loss: 0.072364, score: 0.96875
+[Dev]   loss: 0.127699, score: 0.96060
+epoch 2:  75%|████████████████████████████████████████████████████▎                 | 1167/1563 [00:10<00:03, 120.43it/s]epoch: 2, iteration: 1174, step: 4300, lr: 0.060000
+[Train] loss: 0.009351, score: 1.00000
+[Dev]   loss: 0.099960, score: 0.97140
+epoch 2:  81%|████████████████████████████████████████████████████████▊             | 1268/1563 [00:11<00:02, 116.98it/s]epoch: 2, iteration: 1274, step: 4400, lr: 0.060000
+[Train] loss: 0.020026, score: 1.00000
+[Dev]   loss: 0.095997, score: 0.97190
+epoch 2:  88%|█████████████████████████████████████████████████████████████▎        | 1370/1563 [00:12<00:01, 102.17it/s]epoch: 2, iteration: 1374, step: 4500, lr: 0.060000
+[Train] loss: 0.046497, score: 0.96875
+[Dev]   loss: 0.090827, score: 0.97530
+best accuracy updated to 0.97530, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  94%|█████████████████████████████████████████████████████████████████▉    | 1472/1563 [00:13<00:00, 120.96it/s]epoch: 2, iteration: 1474, step: 4600, lr: 0.060000
+[Train] loss: 0.455858, score: 0.93750
+[Dev]   loss: 0.099055, score: 0.97160
+epoch 2: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:14<00:00, 110.09it/s]
+epoch 3:   1%|▍                                                                        | 10/1563 [00:00<00:15, 98.74it/s]epoch: 3, iteration: 11, step: 4700, lr: 0.060000
+[Train] loss: 0.081902, score: 0.93750
+[Dev]   loss: 0.089864, score: 0.97340
+epoch 3:   6%|████▌                                                                   | 99/1563 [00:00<00:12, 119.21it/s]epoch: 3, iteration: 111, step: 4800, lr: 0.060000
+[Train] loss: 0.007987, score: 1.00000
+[Dev]   loss: 0.082403, score: 0.97720
+best accuracy updated to 0.97720, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  13%|█████████▏                                                             | 201/1563 [00:01<00:11, 120.17it/s]epoch: 3, iteration: 211, step: 4900, lr: 0.060000
+[Train] loss: 0.008464, score: 1.00000
+[Dev]   loss: 0.090096, score: 0.97280
+epoch 3:  20%|█████████████▊                                                         | 305/1563 [00:02<00:10, 119.65it/s]epoch: 3, iteration: 311, step: 5000, lr: 0.060000
+[Train] loss: 0.002426, score: 1.00000
+[Dev]   loss: 0.093295, score: 0.97190
+epoch 3:  26%|██████████████████▌                                                    | 408/1563 [00:03<00:09, 121.38it/s]epoch: 3, iteration: 411, step: 5100, lr: 0.060000
+[Train] loss: 0.022598, score: 1.00000
+[Dev]   loss: 0.090425, score: 0.97360
+epoch 3:  32%|██████████████████████▋                                                | 499/1563 [00:04<00:08, 119.75it/s]epoch: 3, iteration: 511, step: 5200, lr: 0.060000
+[Train] loss: 0.107197, score: 0.93750
+[Dev]   loss: 0.107267, score: 0.97030
+epoch 3:  38%|███████████████████████████▎                                           | 601/1563 [00:05<00:07, 120.88it/s]epoch: 3, iteration: 611, step: 5300, lr: 0.060000
+[Train] loss: 0.077450, score: 0.96875
+[Dev]   loss: 0.106758, score: 0.96770
+epoch 3:  45%|████████████████████████████████                                       | 705/1563 [00:06<00:07, 120.55it/s]epoch: 3, iteration: 711, step: 5400, lr: 0.060000
+[Train] loss: 0.089850, score: 0.96875
+[Dev]   loss: 0.104654, score: 0.96940
+epoch 3:  52%|████████████████████████████████████▋                                  | 807/1563 [00:07<00:06, 117.95it/s]epoch: 3, iteration: 811, step: 5500, lr: 0.060000
+[Train] loss: 0.186866, score: 0.90625
+[Dev]   loss: 0.090880, score: 0.97470
+epoch 3:  58%|█████████████████████████████████████████▎                             | 909/1563 [00:08<00:05, 121.42it/s]epoch: 3, iteration: 911, step: 5600, lr: 0.060000
+[Train] loss: 0.001242, score: 1.00000
+[Dev]   loss: 0.096031, score: 0.97200
+epoch 3:  64%|████████████████████████████████████████████▊                         | 1000/1563 [00:09<00:04, 120.08it/s]epoch: 3, iteration: 1011, step: 5700, lr: 0.060000
+[Train] loss: 0.054552, score: 0.96875
+[Dev]   loss: 0.089351, score: 0.97250
+epoch 3:  71%|█████████████████████████████████████████████████▍                    | 1103/1563 [00:09<00:03, 118.81it/s]epoch: 3, iteration: 1111, step: 5800, lr: 0.060000
+[Train] loss: 0.001156, score: 1.00000
+[Dev]   loss: 0.102643, score: 0.96880
+epoch 3:  77%|██████████████████████████████████████████████████████                | 1206/1563 [00:10<00:02, 122.11it/s]epoch: 3, iteration: 1211, step: 5900, lr: 0.060000
+[Train] loss: 0.086258, score: 0.96875
+[Dev]   loss: 0.094958, score: 0.97240
+epoch 3:  84%|██████████████████████████████████████████████████████████▌           | 1309/1563 [00:11<00:02, 122.14it/s]epoch: 3, iteration: 1311, step: 6000, lr: 0.060000
+[Train] loss: 0.017988, score: 1.00000
+[Dev]   loss: 0.088961, score: 0.97430
+epoch 3:  90%|██████████████████████████████████████████████████████████████▋       | 1399/1563 [00:12<00:01, 119.83it/s]epoch: 3, iteration: 1411, step: 6100, lr: 0.060000
+[Train] loss: 0.042175, score: 0.96875
+[Dev]   loss: 0.088472, score: 0.97390
+epoch 3:  96%|███████████████████████████████████████████████████████████████████▏  | 1501/1563 [00:13<00:00, 117.67it/s]epoch: 3, iteration: 1511, step: 6200, lr: 0.060000
+[Train] loss: 0.052540, score: 0.96875
+[Dev]   loss: 0.100711, score: 0.97080
+epoch 3: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:14<00:00, 109.86it/s]
+epoch 4:   2%|█▋                                                                      | 36/1563 [00:00<00:12, 120.01it/s]epoch: 4, iteration: 48, step: 6300, lr: 0.060000
+[Train] loss: 0.009143, score: 1.00000
+[Dev]   loss: 0.088462, score: 0.97520
+epoch 4:   9%|██████▎                                                                | 138/1563 [00:01<00:11, 123.45it/s]epoch: 4, iteration: 148, step: 6400, lr: 0.060000
+[Train] loss: 0.026280, score: 1.00000
+[Dev]   loss: 0.082809, score: 0.97510
+epoch 4:  15%|██████████▉                                                            | 240/1563 [00:02<00:10, 121.65it/s]epoch: 4, iteration: 248, step: 6500, lr: 0.060000
+[Train] loss: 0.010510, score: 1.00000
+[Dev]   loss: 0.086522, score: 0.97600
+epoch 4:  22%|███████████████▌                                                       | 343/1563 [00:03<00:10, 120.61it/s]epoch: 4, iteration: 348, step: 6600, lr: 0.060000
+[Train] loss: 0.009513, score: 1.00000
+[Dev]   loss: 0.087368, score: 0.97420
+epoch 4:  29%|████████████████████▎                                                  | 446/1563 [00:03<00:09, 122.05it/s]epoch: 4, iteration: 448, step: 6700, lr: 0.060000
+[Train] loss: 0.012812, score: 1.00000
+[Dev]   loss: 0.083342, score: 0.97550
+epoch 4:  34%|████████████████████████▎                                              | 536/1563 [00:04<00:08, 119.90it/s]epoch: 4, iteration: 548, step: 6800, lr: 0.060000
+[Train] loss: 0.007847, score: 1.00000
+[Dev]   loss: 0.080401, score: 0.97740
+best accuracy updated to 0.97740, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  41%|████████████████████████████▉                                          | 638/1563 [00:05<00:07, 120.02it/s]epoch: 4, iteration: 648, step: 6900, lr: 0.060000
+[Train] loss: 0.009707, score: 1.00000
+[Dev]   loss: 0.098308, score: 0.97330
+epoch 4:  47%|█████████████████████████████████▌                                     | 739/1563 [00:06<00:06, 120.18it/s]epoch: 4, iteration: 748, step: 7000, lr: 0.060000
+[Train] loss: 0.005827, score: 1.00000
+[Dev]   loss: 0.091264, score: 0.97260
+epoch 4:  54%|██████████████████████████████████████▏                                | 842/1563 [00:07<00:05, 121.96it/s]epoch: 4, iteration: 848, step: 7100, lr: 0.060000
+[Train] loss: 0.083688, score: 0.96875
+[Dev]   loss: 0.099519, score: 0.97060
+epoch 4:  61%|██████████████████████████████████████████▉                            | 946/1563 [00:08<00:05, 121.55it/s]epoch: 4, iteration: 948, step: 7200, lr: 0.060000
+[Train] loss: 0.029420, score: 0.96875
+[Dev]   loss: 0.086903, score: 0.97390
+epoch 4:  66%|██████████████████████████████████████████████▍                       | 1036/1563 [00:09<00:04, 120.07it/s]epoch: 4, iteration: 1048, step: 7300, lr: 0.060000
+[Train] loss: 0.035837, score: 0.96875
+[Dev]   loss: 0.090180, score: 0.97560
+epoch 4:  73%|███████████████████████████████████████████████████                   | 1139/1563 [00:10<00:03, 122.01it/s]epoch: 4, iteration: 1148, step: 7400, lr: 0.060000
+[Train] loss: 0.034451, score: 1.00000
+[Dev]   loss: 0.092733, score: 0.97260
+epoch 4:  80%|███████████████████████████████████████████████████████▋              | 1243/1563 [00:11<00:02, 120.42it/s]epoch: 4, iteration: 1248, step: 7500, lr: 0.060000
+[Train] loss: 0.077654, score: 0.96875
+[Dev]   loss: 0.080477, score: 0.97760
+best accuracy updated to 0.97760, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  86%|████████████████████████████████████████████████████████████▎         | 1346/1563 [00:12<00:01, 122.72it/s]epoch: 4, iteration: 1348, step: 7600, lr: 0.060000
+[Train] loss: 0.035191, score: 1.00000
+[Dev]   loss: 0.106727, score: 0.96700
+epoch 4:  93%|████████████████████████████████████████████████████████████████▊     | 1447/1563 [00:13<00:00, 118.67it/s]epoch: 4, iteration: 1448, step: 7700, lr: 0.060000
+[Train] loss: 0.003892, score: 1.00000
+[Dev]   loss: 0.088592, score: 0.97470
+epoch 4:  98%|████████████████████████████████████████████████████████████████████▊ | 1536/1563 [00:13<00:00, 119.24it/s]epoch: 4, iteration: 1548, step: 7800, lr: 0.060000
+[Train] loss: 0.003486, score: 1.00000
+[Dev]   loss: 0.082540, score: 0.97420
+epoch 4: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:14<00:00, 109.86it/s] 
+Best validation accuracy: 0.97760
+
+# 学习率-指数衰减
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes> python test_train.py --model mlp --epochs 5 --optimizer sgd --scheduler exp      
+epoch 0:   0%|                                                                                  | 0/1563 [00:00<?, ?it/s]epoch: 0, iteration: 0, step: 0, lr: 0.059940
+[Train] loss: 2.444863, score: 0.15625
+[Dev]   loss: 2.289687, score: 0.16130
+best accuracy updated to 0.16130, saved to ./best_models\mlp\best_model.pickle
+epoch 0:   6%|████▍                                                                   | 96/1563 [00:00<00:06, 217.30it/s]epoch: 0, iteration: 100, step: 100, lr: 0.054233
+[Train] loss: 0.639038, score: 0.81250
+[Dev]   loss: 0.575231, score: 0.84890
+best accuracy updated to 0.84890, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  12%|████████▋                                                              | 192/1563 [00:01<00:06, 212.04it/s]epoch: 0, iteration: 200, step: 200, lr: 0.049070
+[Train] loss: 0.470140, score: 0.87500
+[Dev]   loss: 0.447428, score: 0.87350
+best accuracy updated to 0.87350, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  18%|█████████████                                                          | 287/1563 [00:01<00:06, 211.79it/s]epoch: 0, iteration: 300, step: 300, lr: 0.044398
+[Train] loss: 0.296250, score: 0.87500
+[Dev]   loss: 0.395907, score: 0.89130
+best accuracy updated to 0.89130, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  24%|█████████████████▎                                                     | 382/1563 [00:02<00:05, 207.03it/s]epoch: 0, iteration: 400, step: 400, lr: 0.040171
+[Train] loss: 0.355403, score: 0.87500
+[Dev]   loss: 0.355224, score: 0.90170
+best accuracy updated to 0.90170, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  32%|██████████████████████▌                                                | 496/1563 [00:02<00:05, 213.39it/s]epoch: 0, iteration: 500, step: 500, lr: 0.036346
+[Train] loss: 0.372041, score: 0.87500
+[Dev]   loss: 0.333928, score: 0.90760
+best accuracy updated to 0.90760, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  38%|███████████████████████████▏                                           | 598/1563 [00:03<00:04, 206.14it/s]epoch: 0, iteration: 600, step: 600, lr: 0.032886
+[Train] loss: 0.184404, score: 0.93750
+[Dev]   loss: 0.321447, score: 0.91090
+best accuracy updated to 0.91090, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  45%|███████████████████████████████▌                                       | 696/1563 [00:03<00:04, 210.87it/s]epoch: 0, iteration: 700, step: 700, lr: 0.029755
+[Train] loss: 0.250366, score: 0.93750
+[Dev]   loss: 0.315249, score: 0.91210
+best accuracy updated to 0.91210, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  51%|████████████████████████████████████                                   | 793/1563 [00:04<00:03, 212.71it/s]epoch: 0, iteration: 800, step: 800, lr: 0.026922
+[Train] loss: 0.266164, score: 0.93750
+[Dev]   loss: 0.301482, score: 0.91660
+best accuracy updated to 0.91660, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  57%|████████████████████████████████████████▍                              | 890/1563 [00:04<00:03, 212.14it/s]epoch: 0, iteration: 900, step: 900, lr: 0.024359
+[Train] loss: 0.488764, score: 0.90625
+[Dev]   loss: 0.299741, score: 0.91660
+epoch 0:  63%|████████████████████████████████████████████▊                          | 986/1563 [00:05<00:02, 212.94it/s]epoch: 0, iteration: 1000, step: 1000, lr: 0.022040
+[Train] loss: 0.442113, score: 0.81250
+[Dev]   loss: 0.293494, score: 0.91750
+best accuracy updated to 0.91750, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  69%|████████████████████████████████████████████████▎                     | 1080/1563 [00:05<00:02, 210.92it/s]epoch: 0, iteration: 1100, step: 1100, lr: 0.019941
+[Train] loss: 0.327165, score: 0.90625
+[Dev]   loss: 0.285470, score: 0.92080
+best accuracy updated to 0.92080, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  77%|█████████████████████████████████████████████████████▋                | 1199/1563 [00:06<00:01, 215.99it/s]epoch: 0, iteration: 1200, step: 1200, lr: 0.018043
+[Train] loss: 0.177834, score: 0.96875
+[Dev]   loss: 0.286097, score: 0.91920
+epoch 0:  83%|█████████████████████████████████████████████████████████▉            | 1294/1563 [00:06<00:01, 213.83it/s]epoch: 0, iteration: 1300, step: 1300, lr: 0.016325
+[Train] loss: 0.201172, score: 0.90625
+[Dev]   loss: 0.276873, score: 0.92100
+best accuracy updated to 0.92100, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  89%|██████████████████████████████████████████████████████████████▎       | 1392/1563 [00:07<00:00, 213.76it/s]epoch: 0, iteration: 1400, step: 1400, lr: 0.014771
+[Train] loss: 0.185419, score: 0.96875
+[Dev]   loss: 0.272610, score: 0.92280
+best accuracy updated to 0.92280, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  95%|██████████████████████████████████████████████████████████████████▎   | 1482/1563 [00:07<00:00, 198.78it/s]epoch: 0, iteration: 1500, step: 1500, lr: 0.013364
+[Train] loss: 0.340592, score: 0.84375
+[Dev]   loss: 0.271571, score: 0.92410
+best accuracy updated to 0.92410, saved to ./best_models\mlp\best_model.pickle
+epoch 0: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 187.97it/s]
+epoch 1:   1%|▉                                                                       | 19/1563 [00:00<00:08, 189.30it/s]epoch: 1, iteration: 37, step: 1600, lr: 0.012092
+[Train] loss: 0.251561, score: 0.90625
+[Dev]   loss: 0.266119, score: 0.92620
+best accuracy updated to 0.92620, saved to ./best_models\mlp\best_model.pickle
+epoch 1:   8%|█████▊                                                                 | 129/1563 [00:00<00:06, 211.61it/s]epoch: 1, iteration: 137, step: 1700, lr: 0.010941
+[Train] loss: 0.157357, score: 0.96875
+[Dev]   loss: 0.265293, score: 0.92630
+best accuracy updated to 0.92630, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  14%|██████████                                                             | 221/1563 [00:01<00:06, 206.80it/s]epoch: 1, iteration: 237, step: 1800, lr: 0.009899
+[Train] loss: 0.272636, score: 0.90625
+[Dev]   loss: 0.266969, score: 0.92340
+epoch 1:  20%|██████████████▎                                                        | 315/1563 [00:01<00:05, 210.33it/s]epoch: 1, iteration: 337, step: 1900, lr: 0.008957
+[Train] loss: 0.164962, score: 0.96875
+[Dev]   loss: 0.262104, score: 0.92500
+epoch 1:  28%|███████████████████▌                                                   | 432/1563 [00:02<00:05, 212.38it/s]epoch: 1, iteration: 437, step: 2000, lr: 0.008104
+[Train] loss: 0.364317, score: 0.84375
+[Dev]   loss: 0.261120, score: 0.92640
+best accuracy updated to 0.92640, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  34%|███████████████████████▉                                               | 527/1563 [00:02<00:04, 209.24it/s]epoch: 1, iteration: 537, step: 2100, lr: 0.007332
+[Train] loss: 0.338569, score: 0.87500
+[Dev]   loss: 0.259843, score: 0.92680
+best accuracy updated to 0.92680, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  40%|████████████████████████████▎                                          | 622/1563 [00:03<00:04, 211.28it/s]epoch: 1, iteration: 637, step: 2200, lr: 0.006634
+[Train] loss: 0.128235, score: 0.96875
+[Dev]   loss: 0.258868, score: 0.92600
+epoch 1:  46%|████████████████████████████████▌                                      | 718/1563 [00:03<00:04, 207.16it/s]epoch: 1, iteration: 737, step: 2300, lr: 0.006003
+[Train] loss: 0.238616, score: 0.93750
+[Dev]   loss: 0.258958, score: 0.92730
+best accuracy updated to 0.92730, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  54%|██████████████████████████████████████                                 | 837/1563 [00:04<00:03, 211.76it/s]epoch: 1, iteration: 837, step: 2400, lr: 0.005431
+[Train] loss: 0.135612, score: 1.00000
+[Dev]   loss: 0.256894, score: 0.92870
+best accuracy updated to 0.92870, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  60%|██████████████████████████████████████████▍                            | 934/1563 [00:04<00:02, 214.06it/s]epoch: 1, iteration: 937, step: 2500, lr: 0.004914
+[Train] loss: 0.334328, score: 0.93750
+[Dev]   loss: 0.256207, score: 0.93010
+best accuracy updated to 0.93010, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  66%|██████████████████████████████████████████████▏                       | 1031/1563 [00:05<00:02, 212.84it/s]epoch: 1, iteration: 1037, step: 2600, lr: 0.004446
+[Train] loss: 0.547063, score: 0.84375
+[Dev]   loss: 0.255339, score: 0.92970
+epoch 1:  72%|██████████████████████████████████████████████████▌                   | 1129/1563 [00:05<00:02, 213.35it/s]epoch: 1, iteration: 1137, step: 2700, lr: 0.004023
+[Train] loss: 0.411866, score: 0.90625
+[Dev]   loss: 0.255052, score: 0.92960
+epoch 1:  79%|██████████████████████████████████████████████████████▉               | 1227/1563 [00:06<00:01, 214.73it/s]epoch: 1, iteration: 1237, step: 2800, lr: 0.003640
+[Train] loss: 0.298041, score: 0.90625
+[Dev]   loss: 0.253505, score: 0.93030
+best accuracy updated to 0.93030, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  85%|███████████████████████████████████████████████████████████▌          | 1329/1563 [00:06<00:01, 209.69it/s]epoch: 1, iteration: 1337, step: 2900, lr: 0.003293
+[Train] loss: 0.181440, score: 0.96875
+[Dev]   loss: 0.253452, score: 0.92990
+epoch 1:  91%|███████████████████████████████████████████████████████████████▊      | 1425/1563 [00:07<00:00, 211.50it/s]epoch: 1, iteration: 1437, step: 3000, lr: 0.002980
+[Train] loss: 0.323062, score: 0.90625
+[Dev]   loss: 0.253443, score: 0.93070
+best accuracy updated to 0.93070, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  97%|████████████████████████████████████████████████████████████████████▏ | 1522/1563 [00:07<00:00, 212.11it/s]epoch: 1, iteration: 1537, step: 3100, lr: 0.002696
+[Train] loss: 0.119830, score: 1.00000
+[Dev]   loss: 0.252783, score: 0.92960
+epoch 1: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 188.83it/s]
+epoch 2:   4%|███                                                                     | 66/1563 [00:00<00:06, 221.99it/s]epoch: 2, iteration: 74, step: 3200, lr: 0.002439
+[Train] loss: 0.272549, score: 0.90625
+[Dev]   loss: 0.252443, score: 0.92980
+epoch 2:  10%|███████▏                                                               | 158/1563 [00:00<00:06, 204.50it/s]epoch: 2, iteration: 174, step: 3300, lr: 0.002207
+[Train] loss: 0.133968, score: 1.00000
+[Dev]   loss: 0.251975, score: 0.93050
+epoch 2:  17%|███████████▊                                                           | 260/1563 [00:01<00:05, 217.49it/s]epoch: 2, iteration: 274, step: 3400, lr: 0.001997
+[Train] loss: 0.118277, score: 1.00000
+[Dev]   loss: 0.251106, score: 0.93050
+epoch 2:  23%|████████████████▎                                                      | 358/1563 [00:01<00:05, 217.11it/s]epoch: 2, iteration: 374, step: 3500, lr: 0.001807
+[Train] loss: 0.062071, score: 1.00000
+[Dev]   loss: 0.251337, score: 0.93110
+best accuracy updated to 0.93110, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  29%|████████████████████▌                                                  | 452/1563 [00:02<00:05, 213.11it/s]epoch: 2, iteration: 474, step: 3600, lr: 0.001635
+[Train] loss: 0.231007, score: 0.96875
+[Dev]   loss: 0.250844, score: 0.93000
+epoch 2:  36%|█████████████████████████▊                                             | 569/1563 [00:02<00:04, 217.91it/s]epoch: 2, iteration: 574, step: 3700, lr: 0.001479
+[Train] loss: 0.246849, score: 0.96875
+[Dev]   loss: 0.250394, score: 0.93090
+epoch 2:  43%|██████████████████████████████▎                                        | 666/1563 [00:03<00:04, 215.36it/s]epoch: 2, iteration: 674, step: 3800, lr: 0.001338
+[Train] loss: 0.124516, score: 1.00000
+[Dev]   loss: 0.249941, score: 0.93050
+epoch 2:  49%|██████████████████████████████████▌                                    | 762/1563 [00:03<00:03, 213.11it/s]epoch: 2, iteration: 774, step: 3900, lr: 0.001211
+[Train] loss: 0.217744, score: 0.90625
+[Dev]   loss: 0.249978, score: 0.92970
+epoch 2:  55%|███████████████████████████████████████▏                               | 864/1563 [00:04<00:03, 223.39it/s]epoch: 2, iteration: 874, step: 4000, lr: 0.001096
+[Train] loss: 0.214453, score: 0.93750
+[Dev]   loss: 0.249615, score: 0.93080
+epoch 2:  61%|███████████████████████████████████████████▌                           | 960/1563 [00:04<00:02, 212.55it/s]epoch: 2, iteration: 974, step: 4100, lr: 0.000991
+[Train] loss: 0.222195, score: 0.93750
+[Dev]   loss: 0.249449, score: 0.93140
+best accuracy updated to 0.93140, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  68%|███████████████████████████████████████████████▎                      | 1057/1563 [00:05<00:02, 217.15it/s]epoch: 2, iteration: 1074, step: 4200, lr: 0.000897
+[Train] loss: 0.262349, score: 0.93750
+[Dev]   loss: 0.249601, score: 0.93180
+best accuracy updated to 0.93180, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  74%|███████████████████████████████████████████████████▋                  | 1155/1563 [00:05<00:01, 217.23it/s]epoch: 2, iteration: 1174, step: 4300, lr: 0.000812
+[Train] loss: 0.177506, score: 0.96875
+[Dev]   loss: 0.249534, score: 0.93120
+epoch 2:  81%|█████████████████████████████████████████████████████████             | 1273/1563 [00:06<00:01, 220.76it/s]epoch: 2, iteration: 1274, step: 4400, lr: 0.000734
+[Train] loss: 0.150713, score: 0.96875
+[Dev]   loss: 0.249494, score: 0.93140
+epoch 2:  87%|██████████████████████████████████████████████████████████████         | 1365/1563 [00:07<00:02, 95.49it/s]epoch: 2, iteration: 1374, step: 4500, lr: 0.000664
+[Train] loss: 0.166042, score: 0.93750
+[Dev]   loss: 0.249463, score: 0.93160
+epoch 2:  93%|████████████████████████████████████████████████████████████████▉     | 1450/1563 [00:07<00:00, 173.52it/s]epoch: 2, iteration: 1474, step: 4600, lr: 0.000601
+[Train] loss: 0.553172, score: 0.90625
+[Dev]   loss: 0.249351, score: 0.93130
+epoch 2: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 184.44it/s] 
+epoch 3:   0%|                                                                                  | 0/1563 [00:00<?, ?it/s]epoch: 3, iteration: 11, step: 4700, lr: 0.000544
+[Train] loss: 0.199944, score: 0.90625
+[Dev]   loss: 0.249231, score: 0.93140
+epoch 3:   7%|████▊                                                                  | 105/1563 [00:00<00:06, 216.03it/s]epoch: 3, iteration: 111, step: 4800, lr: 0.000492
+[Train] loss: 0.313827, score: 0.90625
+[Dev]   loss: 0.249182, score: 0.93120
+epoch 3:  13%|█████████                                                              | 199/1563 [00:01<00:06, 209.26it/s]epoch: 3, iteration: 211, step: 4900, lr: 0.000445
+[Train] loss: 0.123413, score: 0.96875
+[Dev]   loss: 0.249061, score: 0.93120
+epoch 3:  19%|█████████████▎                                                         | 293/1563 [00:01<00:06, 211.16it/s]epoch: 3, iteration: 311, step: 5000, lr: 0.000403
+[Train] loss: 0.103109, score: 1.00000
+[Dev]   loss: 0.248981, score: 0.93120
+epoch 3:  25%|█████████████████▋                                                     | 390/1563 [00:02<00:05, 209.96it/s]epoch: 3, iteration: 411, step: 5100, lr: 0.000365
+[Train] loss: 0.257706, score: 0.93750
+[Dev]   loss: 0.248953, score: 0.93130
+epoch 3:  32%|██████████████████████▉                                                | 504/1563 [00:02<00:04, 212.77it/s]epoch: 3, iteration: 511, step: 5200, lr: 0.000330
+[Train] loss: 0.332096, score: 0.87500
+[Dev]   loss: 0.248909, score: 0.93140
+epoch 3:  39%|███████████████████████████▎                                           | 602/1563 [00:03<00:04, 214.83it/s]epoch: 3, iteration: 611, step: 5300, lr: 0.000298
+[Train] loss: 0.356891, score: 0.93750
+[Dev]   loss: 0.248788, score: 0.93150
+epoch 3:  45%|████████████████████████████████                                       | 705/1563 [00:03<00:04, 213.22it/s]epoch: 3, iteration: 711, step: 5400, lr: 0.000270
+[Train] loss: 0.291223, score: 0.90625
+[Dev]   loss: 0.248696, score: 0.93140
+epoch 3:  52%|████████████████████████████████████▋                                  | 807/1563 [00:04<00:03, 221.43it/s]epoch: 3, iteration: 811, step: 5500, lr: 0.000244
+[Train] loss: 0.538058, score: 0.84375
+[Dev]   loss: 0.248693, score: 0.93140
+epoch 3:  58%|█████████████████████████████████████████                              | 905/1563 [00:04<00:03, 216.72it/s]epoch: 3, iteration: 911, step: 5600, lr: 0.000221
+[Train] loss: 0.149677, score: 0.93750
+[Dev]   loss: 0.248696, score: 0.93140
+epoch 3:  64%|████████████████████████████████████████████▉                         | 1003/1563 [00:05<00:02, 216.75it/s]epoch: 3, iteration: 1011, step: 5700, lr: 0.000200
+[Train] loss: 0.412289, score: 0.90625
+[Dev]   loss: 0.248664, score: 0.93150
+epoch 3:  70%|█████████████████████████████████████████████████▎                    | 1100/1563 [00:05<00:02, 216.21it/s]epoch: 3, iteration: 1111, step: 5800, lr: 0.000181
+[Train] loss: 0.067516, score: 1.00000
+[Dev]   loss: 0.248664, score: 0.93140
+epoch 3:  77%|█████████████████████████████████████████████████████▌                | 1196/1563 [00:06<00:01, 212.38it/s]epoch: 3, iteration: 1211, step: 5900, lr: 0.000164
+[Train] loss: 0.163500, score: 0.96875
+[Dev]   loss: 0.248649, score: 0.93130
+epoch 3:  83%|█████████████████████████████████████████████████████████▊            | 1291/1563 [00:06<00:01, 213.50it/s]epoch: 3, iteration: 1311, step: 6000, lr: 0.000148
+[Train] loss: 0.181424, score: 0.93750
+[Dev]   loss: 0.248636, score: 0.93140
+epoch 3:  89%|██████████████████████████████████████████████████████████████▏       | 1388/1563 [00:07<00:00, 217.93it/s]epoch: 3, iteration: 1411, step: 6100, lr: 0.000134
+[Train] loss: 0.092061, score: 1.00000
+[Dev]   loss: 0.248609, score: 0.93130
+epoch 3:  97%|███████████████████████████████████████████████████████████████████▌  | 1509/1563 [00:07<00:00, 223.09it/s]epoch: 3, iteration: 1511, step: 6200, lr: 0.000121
+[Train] loss: 0.339409, score: 0.90625
+[Dev]   loss: 0.248595, score: 0.93160
+epoch 3: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 192.05it/s]
+epoch 4:   3%|█▉                                                                      | 43/1563 [00:00<00:06, 217.86it/s]epoch: 4, iteration: 48, step: 6300, lr: 0.000110
+[Train] loss: 0.248985, score: 0.96875
+[Dev]   loss: 0.248594, score: 0.93140
+epoch 4:   9%|██████▏                                                                | 135/1563 [00:00<00:06, 205.49it/s]epoch: 4, iteration: 148, step: 6400, lr: 0.000099
+[Train] loss: 0.253372, score: 0.93750
+[Dev]   loss: 0.248571, score: 0.93130
+epoch 4:  15%|██████████▍                                                            | 230/1563 [00:01<00:06, 209.41it/s]epoch: 4, iteration: 248, step: 6500, lr: 0.000090
+[Train] loss: 0.238473, score: 0.93750
+[Dev]   loss: 0.248556, score: 0.93130
+epoch 4:  21%|██████████████▊                                                        | 326/1563 [00:01<00:05, 212.67it/s]epoch: 4, iteration: 348, step: 6600, lr: 0.000081
+[Train] loss: 0.109151, score: 1.00000
+[Dev]   loss: 0.248524, score: 0.93140
+epoch 4:  28%|████████████████████▏                                                  | 444/1563 [00:02<00:05, 222.93it/s]epoch: 4, iteration: 448, step: 6700, lr: 0.000074
+[Train] loss: 0.093026, score: 0.96875
+[Dev]   loss: 0.248512, score: 0.93140
+epoch 4:  34%|████████████████████████▍                                              | 539/1563 [00:02<00:04, 213.26it/s]epoch: 4, iteration: 548, step: 6800, lr: 0.000067
+[Train] loss: 0.433998, score: 0.81250
+[Dev]   loss: 0.248505, score: 0.93140
+epoch 4:  41%|████████████████████████████▉                                          | 636/1563 [00:03<00:04, 214.18it/s]epoch: 4, iteration: 648, step: 6900, lr: 0.000060
+[Train] loss: 0.298102, score: 0.90625
+[Dev]   loss: 0.248497, score: 0.93140
+epoch 4:  47%|█████████████████████████████████▎                                     | 732/1563 [00:03<00:03, 211.35it/s]epoch: 4, iteration: 748, step: 7000, lr: 0.000054
+[Train] loss: 0.196941, score: 0.96875
+[Dev]   loss: 0.248499, score: 0.93140
+epoch 4:  53%|█████████████████████████████████████▋                                 | 831/1563 [00:04<00:03, 215.42it/s]epoch: 4, iteration: 848, step: 7100, lr: 0.000049
+[Train] loss: 0.306482, score: 0.93750
+[Dev]   loss: 0.248496, score: 0.93140
+epoch 4:  59%|██████████████████████████████████████████                             | 926/1563 [00:04<00:03, 212.04it/s]epoch: 4, iteration: 948, step: 7200, lr: 0.000045
+[Train] loss: 0.418600, score: 0.90625
+[Dev]   loss: 0.248486, score: 0.93140
+epoch 4:  67%|██████████████████████████████████████████████▋                       | 1043/1563 [00:05<00:02, 217.89it/s]epoch: 4, iteration: 1048, step: 7300, lr: 0.000040
+[Train] loss: 0.126023, score: 0.93750
+[Dev]   loss: 0.248486, score: 0.93140
+epoch 4:  73%|███████████████████████████████████████████████████                   | 1139/1563 [00:05<00:01, 212.80it/s]epoch: 4, iteration: 1148, step: 7400, lr: 0.000037
+[Train] loss: 0.241782, score: 0.93750
+[Dev]   loss: 0.248490, score: 0.93140
+epoch 4:  79%|███████████████████████████████████████████████████████▍              | 1237/1563 [00:06<00:01, 216.99it/s]epoch: 4, iteration: 1248, step: 7500, lr: 0.000033
+[Train] loss: 0.150997, score: 0.93750
+[Dev]   loss: 0.248481, score: 0.93140
+epoch 4:  85%|███████████████████████████████████████████████████████████▋          | 1333/1563 [00:06<00:01, 213.67it/s]epoch: 4, iteration: 1348, step: 7600, lr: 0.000030
+[Train] loss: 0.085143, score: 0.96875
+[Dev]   loss: 0.248477, score: 0.93150
+epoch 4:  91%|███████████████████████████████████████████████████████████████▉      | 1429/1563 [00:07<00:00, 212.05it/s]epoch: 4, iteration: 1448, step: 7700, lr: 0.000027
+[Train] loss: 0.129980, score: 1.00000
+[Dev]   loss: 0.248473, score: 0.93140
+epoch 4:  98%|████████████████████████████████████████████████████████████████████▎ | 1524/1563 [00:07<00:00, 209.62it/s]epoch: 4, iteration: 1548, step: 7800, lr: 0.000024
+[Train] loss: 0.065536, score: 1.00000
+[Dev]   loss: 0.248469, score: 0.93140
+epoch 4: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 192.29it/s] 
+Best validation accuracy: 0.93180
+
+# 正则化
+PS C:\Users\CT\Desktop\张筱霖临时文件夹\PJ1\codes> python test_train.py --model mlp --epochs 5 --weight_decay 1e-4      
+epoch 0:   0%|                                                                                  | 0/1563 [00:00<?, ?it/s]epoch: 0, iteration: 0, step: 0, lr: 0.060000
+[Train] loss: 2.444863, score: 0.15625
+[Dev]   loss: 2.289687, score: 0.16130
+best accuracy updated to 0.16130, saved to ./best_models\mlp\best_model.pickle
+epoch 0:   6%|████▍                                                                   | 96/1563 [00:00<00:06, 214.32it/s]epoch: 0, iteration: 100, step: 100, lr: 0.060000
+[Train] loss: 0.629057, score: 0.81250
+[Dev]   loss: 0.569235, score: 0.84840
+best accuracy updated to 0.84840, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  12%|████████▎                                                              | 183/1563 [00:01<00:08, 168.24it/s]epoch: 0, iteration: 200, step: 200, lr: 0.060000
+[Train] loss: 0.465565, score: 0.87500
+[Dev]   loss: 0.439821, score: 0.87470
+best accuracy updated to 0.87470, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  19%|█████████████▏                                                         | 291/1563 [00:01<00:06, 202.94it/s]epoch: 0, iteration: 300, step: 300, lr: 0.060000
+[Train] loss: 0.279825, score: 0.90625
+[Dev]   loss: 0.391770, score: 0.89140
+best accuracy updated to 0.89140, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  24%|█████████████████▏                                                     | 378/1563 [00:02<00:06, 192.71it/s]epoch: 0, iteration: 400, step: 400, lr: 0.060000
+[Train] loss: 0.328052, score: 0.87500
+[Dev]   loss: 0.341684, score: 0.90390
+best accuracy updated to 0.90390, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  31%|██████████████████████                                                 | 487/1563 [00:02<00:05, 202.98it/s]epoch: 0, iteration: 500, step: 500, lr: 0.060000
+[Train] loss: 0.364182, score: 0.87500
+[Dev]   loss: 0.316727, score: 0.91170
+best accuracy updated to 0.91170, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  38%|███████████████████████████                                            | 597/1563 [00:03<00:04, 198.33it/s]epoch: 0, iteration: 600, step: 600, lr: 0.060000
+[Train] loss: 0.158903, score: 0.96875
+[Dev]   loss: 0.303829, score: 0.91540
+best accuracy updated to 0.91540, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  44%|███████████████████████████████▏                                       | 686/1563 [00:03<00:04, 194.90it/s]epoch: 0, iteration: 700, step: 700, lr: 0.060000
+[Train] loss: 0.242240, score: 0.93750
+[Dev]   loss: 0.307814, score: 0.91140
+epoch 0:  50%|███████████████████████████████████▍                                   | 780/1563 [00:04<00:03, 207.82it/s]epoch: 0, iteration: 800, step: 800, lr: 0.030000
+[Train] loss: 0.229785, score: 0.93750
+[Dev]   loss: 0.275068, score: 0.92300
+best accuracy updated to 0.92300, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  57%|████████████████████████████████████████▎                              | 887/1563 [00:05<00:03, 192.67it/s]epoch: 0, iteration: 900, step: 900, lr: 0.030000
+[Train] loss: 0.482465, score: 0.93750
+[Dev]   loss: 0.271040, score: 0.92450
+best accuracy updated to 0.92450, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  63%|████████████████████████████████████████████▋                          | 985/1563 [00:05<00:02, 214.52it/s]epoch: 0, iteration: 1000, step: 1000, lr: 0.030000
+[Train] loss: 0.399127, score: 0.87500
+[Dev]   loss: 0.267499, score: 0.92480
+best accuracy updated to 0.92480, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  70%|████████████████████████████████████████████████▉                     | 1093/1563 [00:06<00:02, 195.12it/s]epoch: 0, iteration: 1100, step: 1100, lr: 0.030000
+[Train] loss: 0.286131, score: 0.93750
+[Dev]   loss: 0.257776, score: 0.92750
+best accuracy updated to 0.92750, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  75%|████████████████████████████████████████████████████▋                 | 1177/1563 [00:06<00:02, 185.21it/s]epoch: 0, iteration: 1200, step: 1200, lr: 0.030000
+[Train] loss: 0.161144, score: 0.96875
+[Dev]   loss: 0.260189, score: 0.92600
+epoch 0:  82%|█████████████████████████████████████████████████████████▎            | 1279/1563 [00:07<00:01, 219.69it/s]epoch: 0, iteration: 1300, step: 1300, lr: 0.030000
+[Train] loss: 0.187153, score: 0.93750
+[Dev]   loss: 0.249242, score: 0.92860
+best accuracy updated to 0.92860, saved to ./best_models\mlp\best_model.pickle
+epoch 0:  88%|█████████████████████████████████████████████████████████████▋        | 1376/1563 [00:07<00:00, 218.04it/s]epoch: 0, iteration: 1400, step: 1400, lr: 0.030000
+[Train] loss: 0.168030, score: 0.96875
+[Dev]   loss: 0.244292, score: 0.92850
+epoch 0:  96%|███████████████████████████████████████████████████████████████████▏  | 1500/1563 [00:08<00:00, 229.45it/s]epoch: 0, iteration: 1500, step: 1500, lr: 0.030000
+[Train] loss: 0.294452, score: 0.90625
+[Dev]   loss: 0.242921, score: 0.93120
+best accuracy updated to 0.93120, saved to ./best_models\mlp\best_model.pickle
+epoch 0: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:08<00:00, 182.75it/s]
+epoch 1:   1%|▊                                                                       | 18/1563 [00:00<00:08, 173.12it/s]epoch: 1, iteration: 37, step: 1600, lr: 0.030000
+[Train] loss: 0.210158, score: 0.93750
+[Dev]   loss: 0.235166, score: 0.93360
+best accuracy updated to 0.93360, saved to ./best_models\mlp\best_model.pickle
+epoch 1:   9%|██████▏                                                                | 136/1563 [00:00<00:06, 219.63it/s]epoch: 1, iteration: 137, step: 1700, lr: 0.030000
+[Train] loss: 0.142107, score: 0.96875
+[Dev]   loss: 0.233815, score: 0.93350
+epoch 1:  15%|██████████▋                                                            | 236/1563 [00:01<00:05, 224.93it/s]epoch: 1, iteration: 237, step: 1800, lr: 0.030000
+[Train] loss: 0.211023, score: 0.90625
+[Dev]   loss: 0.235583, score: 0.93210
+epoch 1:  20%|██████████████▏                                                        | 312/1563 [00:01<00:05, 218.86it/s]epoch: 1, iteration: 337, step: 1900, lr: 0.030000
+[Train] loss: 0.112394, score: 0.96875
+[Dev]   loss: 0.228138, score: 0.93350
+epoch 1:  26%|██████████████████▊                                                    | 414/1563 [00:02<00:05, 223.77it/s]epoch: 1, iteration: 437, step: 2000, lr: 0.030000
+[Train] loss: 0.298587, score: 0.90625
+[Dev]   loss: 0.224571, score: 0.93540
+best accuracy updated to 0.93540, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  34%|███████████████████████▊                                               | 524/1563 [00:02<00:07, 145.01it/s]epoch: 1, iteration: 537, step: 2100, lr: 0.030000
+[Train] loss: 0.296213, score: 0.87500
+[Dev]   loss: 0.223822, score: 0.93530
+epoch 1:  40%|████████████████████████████▍                                          | 626/1563 [00:03<00:06, 136.21it/s]epoch: 1, iteration: 637, step: 2200, lr: 0.030000
+[Train] loss: 0.095437, score: 0.96875
+[Dev]   loss: 0.220035, score: 0.93570
+best accuracy updated to 0.93570, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  47%|█████████████████████████████████                                      | 728/1563 [00:04<00:05, 139.76it/s]epoch: 1, iteration: 737, step: 2300, lr: 0.030000
+[Train] loss: 0.179548, score: 0.93750
+[Dev]   loss: 0.218330, score: 0.93590
+best accuracy updated to 0.93590, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  53%|█████████████████████████████████████▋                                 | 831/1563 [00:05<00:05, 139.25it/s]epoch: 1, iteration: 837, step: 2400, lr: 0.015000
+[Train] loss: 0.103893, score: 0.96875
+[Dev]   loss: 0.215202, score: 0.93880
+best accuracy updated to 0.93880, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  60%|██████████████████████████████████████████▎                            | 932/1563 [00:06<00:04, 135.86it/s]epoch: 1, iteration: 937, step: 2500, lr: 0.015000
+[Train] loss: 0.273291, score: 0.90625
+[Dev]   loss: 0.211160, score: 0.94190
+best accuracy updated to 0.94190, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  66%|█████████████████████████████████████████████▉                        | 1026/1563 [00:07<00:04, 117.64it/s]epoch: 1, iteration: 1037, step: 2600, lr: 0.015000
+[Train] loss: 0.422112, score: 0.87500
+[Dev]   loss: 0.210915, score: 0.94070
+epoch 1:  73%|██████████████████████████████████████████████████▊                   | 1134/1563 [00:08<00:03, 129.51it/s]epoch: 1, iteration: 1137, step: 2700, lr: 0.015000
+[Train] loss: 0.342364, score: 0.90625
+[Dev]   loss: 0.209765, score: 0.94100
+epoch 1:  78%|██████████████████████████████████████████████████████▊               | 1225/1563 [00:09<00:02, 138.29it/s]epoch: 1, iteration: 1237, step: 2800, lr: 0.015000
+[Train] loss: 0.251160, score: 0.90625
+[Dev]   loss: 0.205854, score: 0.94210
+best accuracy updated to 0.94210, saved to ./best_models\mlp\best_model.pickle
+epoch 1:  85%|███████████████████████████████████████████████████████████▏          | 1322/1563 [00:09<00:01, 151.15it/s]epoch: 1, iteration: 1337, step: 2900, lr: 0.015000
+[Train] loss: 0.119895, score: 0.96875
+[Dev]   loss: 0.205434, score: 0.94100
+epoch 1:  92%|████████████████████████████████████████████████████████████████      | 1431/1563 [00:10<00:00, 150.42it/s]epoch: 1, iteration: 1437, step: 3000, lr: 0.015000
+[Train] loss: 0.285216, score: 0.90625
+[Dev]   loss: 0.206819, score: 0.94170
+epoch 1:  98%|████████████████████████████████████████████████████████████████████▊ | 1537/1563 [00:11<00:00, 142.54it/s]epoch: 1, iteration: 1537, step: 3100, lr: 0.015000
+[Train] loss: 0.071043, score: 1.00000
+[Dev]   loss: 0.206784, score: 0.94000
+epoch 1: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:12<00:00, 130.03it/s]
+epoch 2:   5%|███▎                                                                    | 73/1563 [00:00<00:10, 148.93it/s]epoch: 2, iteration: 74, step: 3200, lr: 0.015000
+[Train] loss: 0.206228, score: 0.90625
+[Dev]   loss: 0.204620, score: 0.94180
+epoch 2:  11%|███████▊                                                               | 171/1563 [00:01<00:13, 106.41it/s]epoch: 2, iteration: 174, step: 3300, lr: 0.015000
+[Train] loss: 0.081834, score: 1.00000
+[Dev]   loss: 0.201785, score: 0.94070
+epoch 2:  18%|████████████▍                                                          | 274/1563 [00:02<00:09, 140.76it/s]epoch: 2, iteration: 274, step: 3400, lr: 0.015000
+[Train] loss: 0.088505, score: 0.96875
+[Dev]   loss: 0.199247, score: 0.94260
+best accuracy updated to 0.94260, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  23%|████████████████▍                                                      | 362/1563 [00:03<00:08, 134.30it/s]epoch: 2, iteration: 374, step: 3500, lr: 0.015000
+[Train] loss: 0.044550, score: 1.00000
+[Dev]   loss: 0.198086, score: 0.94420
+best accuracy updated to 0.94420, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  30%|█████████████████████▎                                                 | 469/1563 [00:04<00:07, 144.15it/s]epoch: 2, iteration: 474, step: 3600, lr: 0.015000
+[Train] loss: 0.221580, score: 0.96875
+[Dev]   loss: 0.197129, score: 0.94400
+epoch 2:  36%|█████████████████████████▉                                             | 570/1563 [00:05<00:08, 123.38it/s]epoch: 2, iteration: 574, step: 3700, lr: 0.015000
+[Train] loss: 0.152531, score: 0.96875
+[Dev]   loss: 0.196727, score: 0.94450
+best accuracy updated to 0.94450, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  42%|██████████████████████████████                                         | 663/1563 [00:05<00:07, 123.05it/s]epoch: 2, iteration: 674, step: 3800, lr: 0.015000
+[Train] loss: 0.065948, score: 1.00000
+[Dev]   loss: 0.194722, score: 0.94500
+best accuracy updated to 0.94500, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  49%|██████████████████████████████████▌                                    | 761/1563 [00:06<00:06, 133.46it/s]epoch: 2, iteration: 774, step: 3900, lr: 0.015000
+[Train] loss: 0.169232, score: 0.96875
+[Dev]   loss: 0.194655, score: 0.94440
+epoch 2:  55%|███████████████████████████████████████▏                               | 864/1563 [00:07<00:04, 141.66it/s]epoch: 2, iteration: 874, step: 4000, lr: 0.007500
+[Train] loss: 0.139171, score: 0.93750
+[Dev]   loss: 0.192069, score: 0.94570
+best accuracy updated to 0.94570, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  62%|███████████████████████████████████████████▊                           | 964/1563 [00:08<00:04, 136.93it/s]epoch: 2, iteration: 974, step: 4100, lr: 0.007500
+[Train] loss: 0.147419, score: 0.93750
+[Dev]   loss: 0.191613, score: 0.94610
+best accuracy updated to 0.94610, saved to ./best_models\mlp\best_model.pickle
+epoch 2:  68%|███████████████████████████████████████████████▌                      | 1061/1563 [00:09<00:03, 128.77it/s]epoch: 2, iteration: 1074, step: 4200, lr: 0.007500
+[Train] loss: 0.190041, score: 0.93750
+[Dev]   loss: 0.191873, score: 0.94610
+epoch 2:  74%|███████████████████████████████████████████████████▊                  | 1158/1563 [00:10<00:03, 133.84it/s]epoch: 2, iteration: 1174, step: 4300, lr: 0.007500
+[Train] loss: 0.130168, score: 0.96875
+[Dev]   loss: 0.191109, score: 0.94540
+epoch 2:  81%|████████████████████████████████████████████████████████▍             | 1259/1563 [00:11<00:02, 138.79it/s]epoch: 2, iteration: 1274, step: 4400, lr: 0.007500
+[Train] loss: 0.085207, score: 0.96875
+[Dev]   loss: 0.190731, score: 0.94530
+epoch 2:  88%|█████████████████████████████████████████████████████████████▌        | 1374/1563 [00:12<00:01, 138.08it/s]epoch: 2, iteration: 1374, step: 4500, lr: 0.007500
+[Train] loss: 0.171107, score: 0.93750
+[Dev]   loss: 0.190139, score: 0.94600
+epoch 2:  93%|█████████████████████████████████████████████████████████████████▎    | 1459/1563 [00:12<00:00, 129.06it/s]epoch: 2, iteration: 1474, step: 4600, lr: 0.007500
+[Train] loss: 0.456949, score: 0.93750
+[Dev]   loss: 0.189423, score: 0.94620
+best accuracy updated to 0.94620, saved to ./best_models\mlp\best_model.pickle
+epoch 2: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:13<00:00, 113.89it/s] 
+epoch 3:   1%|▍                                                                         | 9/1563 [00:00<00:18, 86.00it/s]epoch: 3, iteration: 11, step: 4700, lr: 0.007500
+[Train] loss: 0.145107, score: 0.96875
+[Dev]   loss: 0.188904, score: 0.94560
+epoch 3:   6%|████▌                                                                   | 98/1563 [00:00<00:11, 129.95it/s]epoch: 3, iteration: 111, step: 4800, lr: 0.007500
+[Train] loss: 0.215714, score: 0.90625
+[Dev]   loss: 0.188333, score: 0.94640
+best accuracy updated to 0.94640, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  13%|█████████▌                                                             | 211/1563 [00:01<00:09, 138.30it/s]epoch: 3, iteration: 211, step: 4900, lr: 0.007500
+[Train] loss: 0.062505, score: 1.00000
+[Dev]   loss: 0.187743, score: 0.94510
+epoch 3:  19%|█████████████▌                                                         | 298/1563 [00:02<00:09, 134.99it/s]epoch: 3, iteration: 311, step: 5000, lr: 0.007500
+[Train] loss: 0.058656, score: 1.00000
+[Dev]   loss: 0.188152, score: 0.94610
+epoch 3:  26%|██████████████████▎                                                    | 402/1563 [00:03<00:08, 142.62it/s]epoch: 3, iteration: 411, step: 5100, lr: 0.007500
+[Train] loss: 0.187064, score: 0.96875
+[Dev]   loss: 0.187532, score: 0.94560
+epoch 3:  33%|███████████████████████▏                                               | 510/1563 [00:04<00:07, 147.27it/s]epoch: 3, iteration: 511, step: 5200, lr: 0.007500
+[Train] loss: 0.182946, score: 0.93750
+[Dev]   loss: 0.186927, score: 0.94620
+epoch 3:  39%|███████████████████████████▋                                           | 609/1563 [00:05<00:06, 153.94it/s]epoch: 3, iteration: 611, step: 5300, lr: 0.007500
+[Train] loss: 0.291960, score: 0.96875
+[Dev]   loss: 0.186887, score: 0.94580
+epoch 3:  45%|████████████████████████████████▎                                      | 711/1563 [00:05<00:06, 130.53it/s]epoch: 3, iteration: 711, step: 5400, lr: 0.007500
+[Train] loss: 0.227985, score: 0.93750
+[Dev]   loss: 0.185422, score: 0.94690
+best accuracy updated to 0.94690, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  51%|████████████████████████████████████▌                                  | 804/1563 [00:06<00:06, 119.03it/s]epoch: 3, iteration: 811, step: 5500, lr: 0.007500
+[Train] loss: 0.389275, score: 0.87500
+[Dev]   loss: 0.185238, score: 0.94740
+best accuracy updated to 0.94740, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  58%|█████████████████████████████████████████▏                             | 906/1563 [00:07<00:04, 139.56it/s]epoch: 3, iteration: 911, step: 5600, lr: 0.007500
+[Train] loss: 0.109229, score: 0.96875
+[Dev]   loss: 0.185106, score: 0.94730
+epoch 3:  64%|█████████████████████████████████████████████                         | 1007/1563 [00:08<00:04, 137.26it/s]epoch: 3, iteration: 1011, step: 5700, lr: 0.007500
+[Train] loss: 0.268521, score: 0.96875
+[Dev]   loss: 0.185788, score: 0.94640
+epoch 3:  70%|█████████████████████████████████████████████████                     | 1096/1563 [00:09<00:03, 136.39it/s]epoch: 3, iteration: 1111, step: 5800, lr: 0.007500
+[Train] loss: 0.037000, score: 1.00000
+[Dev]   loss: 0.185347, score: 0.94760
+best accuracy updated to 0.94760, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  77%|██████████████████████████████████████████████████████▏               | 1209/1563 [00:10<00:02, 134.45it/s]epoch: 3, iteration: 1211, step: 5900, lr: 0.007500
+[Train] loss: 0.151870, score: 0.96875
+[Dev]   loss: 0.183131, score: 0.94820
+best accuracy updated to 0.94820, saved to ./best_models\mlp\best_model.pickle
+epoch 3:  83%|██████████████████████████████████████████████████████████▏           | 1300/1563 [00:11<00:02, 118.48it/s]epoch: 3, iteration: 1311, step: 6000, lr: 0.007500
+[Train] loss: 0.093190, score: 0.96875
+[Dev]   loss: 0.183184, score: 0.94810
+epoch 3:  90%|██████████████████████████████████████████████████████████████▋       | 1400/1563 [00:12<00:01, 126.99it/s]epoch: 3, iteration: 1411, step: 6100, lr: 0.007500
+[Train] loss: 0.056792, score: 1.00000
+[Dev]   loss: 0.182210, score: 0.94770
+epoch 3:  96%|███████████████████████████████████████████████████████████████████   | 1497/1563 [00:13<00:00, 125.16it/s]epoch: 3, iteration: 1511, step: 6200, lr: 0.007500
+[Train] loss: 0.272107, score: 0.90625
+[Dev]   loss: 0.182594, score: 0.94790
+epoch 3: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:13<00:00, 114.44it/s] 
+epoch 4:   3%|██▏                                                                     | 47/1563 [00:00<00:09, 161.96it/s]epoch: 4, iteration: 48, step: 6300, lr: 0.007500
+[Train] loss: 0.175580, score: 0.96875
+[Dev]   loss: 0.182193, score: 0.94760
+epoch 4:   9%|██████▏                                                                | 136/1563 [00:01<00:11, 128.92it/s]epoch: 4, iteration: 148, step: 6400, lr: 0.007500
+[Train] loss: 0.215317, score: 0.93750
+[Dev]   loss: 0.181092, score: 0.94880
+best accuracy updated to 0.94880, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  16%|███████████                                                            | 244/1563 [00:01<00:09, 143.97it/s]epoch: 4, iteration: 248, step: 6500, lr: 0.007500
+[Train] loss: 0.186485, score: 0.93750
+[Dev]   loss: 0.180931, score: 0.94760
+epoch 4:  22%|███████████████▌                                                       | 342/1563 [00:02<00:09, 130.96it/s]epoch: 4, iteration: 348, step: 6600, lr: 0.007500
+[Train] loss: 0.071494, score: 1.00000
+[Dev]   loss: 0.180112, score: 0.94790
+epoch 4:  28%|████████████████████▏                                                  | 445/1563 [00:03<00:08, 131.98it/s]epoch: 4, iteration: 448, step: 6700, lr: 0.007500
+[Train] loss: 0.051496, score: 1.00000
+[Dev]   loss: 0.180030, score: 0.94870
+epoch 4:  35%|████████████████████████▊                                              | 545/1563 [00:04<00:08, 113.99it/s]epoch: 4, iteration: 548, step: 6800, lr: 0.007500
+[Train] loss: 0.298643, score: 0.93750
+[Dev]   loss: 0.179285, score: 0.94900
+best accuracy updated to 0.94900, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  40%|████████████████████████████▊                                          | 633/1563 [00:05<00:06, 133.60it/s]epoch: 4, iteration: 648, step: 6900, lr: 0.007500
+[Train] loss: 0.196080, score: 0.96875
+[Dev]   loss: 0.179198, score: 0.94910
+best accuracy updated to 0.94910, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  48%|█████████████████████████████████▉                                     | 748/1563 [00:06<00:05, 143.59it/s]epoch: 4, iteration: 748, step: 7000, lr: 0.007500
+[Train] loss: 0.108175, score: 1.00000
+[Dev]   loss: 0.179122, score: 0.94840
+epoch 4:  54%|██████████████████████████████████████▍                                | 845/1563 [00:07<00:05, 127.06it/s]epoch: 4, iteration: 848, step: 7100, lr: 0.007500
+[Train] loss: 0.243899, score: 0.93750
+[Dev]   loss: 0.178734, score: 0.94940
+best accuracy updated to 0.94940, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  60%|██████████████████████████████████████████▉                            | 945/1563 [00:08<00:04, 133.20it/s]epoch: 4, iteration: 948, step: 7200, lr: 0.007500
+[Train] loss: 0.253657, score: 0.93750
+[Dev]   loss: 0.178317, score: 0.94980
+best accuracy updated to 0.94980, saved to ./best_models\mlp\best_model.pickle
+epoch 4:  66%|██████████████████████████████████████████████▌                       | 1039/1563 [00:09<00:04, 129.37it/s]epoch: 4, iteration: 1048, step: 7300, lr: 0.007500
+[Train] loss: 0.061749, score: 1.00000
+[Dev]   loss: 0.178594, score: 0.94940
+epoch 4:  73%|███████████████████████████████████████████████████▍                  | 1148/1563 [00:10<00:02, 144.89it/s]epoch: 4, iteration: 1148, step: 7400, lr: 0.007500
+[Train] loss: 0.191966, score: 0.93750
+[Dev]   loss: 0.178679, score: 0.94870
+epoch 4:  79%|███████████████████████████████████████████████████████▍              | 1239/1563 [00:10<00:02, 134.71it/s]epoch: 4, iteration: 1248, step: 7500, lr: 0.007500
+[Train] loss: 0.114144, score: 0.93750
+[Dev]   loss: 0.177318, score: 0.94870
+epoch 4:  86%|████████████████████████████████████████████████████████████▏         | 1345/1563 [00:11<00:01, 142.23it/s]epoch: 4, iteration: 1348, step: 7600, lr: 0.007500
+[Train] loss: 0.048921, score: 1.00000
+[Dev]   loss: 0.177116, score: 0.94900
+epoch 4:  92%|████████████████████████████████████████████████████████████████▍     | 1439/1563 [00:12<00:00, 143.07it/s]epoch: 4, iteration: 1448, step: 7700, lr: 0.007500
+[Train] loss: 0.070309, score: 1.00000
+[Dev]   loss: 0.175873, score: 0.94900
+epoch 4:  99%|█████████████████████████████████████████████████████████████████████ | 1543/1563 [00:13<00:00, 140.26it/s]epoch: 4, iteration: 1548, step: 7800, lr: 0.007500
+[Train] loss: 0.046602, score: 1.00000
+[Dev]   loss: 0.176193, score: 0.95040
+best accuracy updated to 0.95040, saved to ./best_models\mlp\best_model.pickle
+epoch 4: 100%|██████████████████████████████████████████████████████████████████████| 1563/1563 [00:13<00:00, 114.35it/s]
+Best validation accuracy: 0.95040
